@@ -1,0 +1,75 @@
+{
+  "agent": "ledger-evaluator",
+  "evaluated_at": "2026-11-28T22:23:52.662686+00:00",
+  "horizons": [
+    1,
+    3,
+    6,
+    12,
+    24
+  ],
+  "decisions_total": 399,
+  "records_total": 1995,
+  "settled_records": 1857,
+  "pending_records": 138,
+  "directional_records": 472,
+  "directional_hits": 223,
+  "direction_accuracy_pct": 47.25,
+  "guarded_records": 937,
+  "supported_risk_warnings": 621,
+  "risk_warning_support_pct": 66.28,
+  "by_decision": {
+    "PAPER_PLAN": {
+      "records": 825,
+      "settled": 825,
+      "pending": 0
+    },
+    "ALERT": {
+      "records": 1170,
+      "settled": 1032,
+      "pending": 138
+    }
+  },
+  "by_horizon": {
+    "1": {
+      "settled": 396,
+      "directional": 103,
+      "hits": 54,
+      "accuracy_pct": 52.43
+    },
+    "3": {
+      "settled": 390,
+      "directional": 103,
+      "hits": 48,
+      "accuracy_pct": 46.6
+    },
+    "6": {
+      "settled": 381,
+      "directional": 97,
+      "hits": 46,
+      "accuracy_pct": 47.42
+    },
+    "12": {
+      "settled": 363,
+      "directional": 90,
+      "hits": 41,
+      "accuracy_pct": 45.56
+    },
+    "24": {
+      "settled": 327,
+      "directional": 79,
+      "hits": 34,
+      "accuracy_pct": 43.04
+    }
+  },
+  "limitations": [
+    "Persistent scorecard aggregates all settled v2 evaluations; pending horizons are excluded.",
+    "Does not modify production alerts, Telegram, or legacy history writers.",
+    "Direction accuracy is descriptive, not causal proof.",
+    "Phase 7 horizons include 12 and 24 bars for longer replay."
+  ],
+  "schema_version": 2,
+  "phase": 7,
+  "evaluation_mode": "walkforward_backtest",
+  "walkforward_batch_id": "walkforward-2622c44ba4e1"
+}
