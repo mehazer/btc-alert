@@ -1,0 +1,182 @@
+{
+  "agent": "forecast-scorecard",
+  "evaluated_at": "2026-11-29T05:42:48.475405+00:00",
+  "forecasts_total": 402,
+  "active_forecasts": 26,
+  "abstain_count": 376,
+  "abstain_rate_pct": 93.53,
+  "settled_rows": 85,
+  "pending_rows": 66,
+  "directional_settled": 85,
+  "directional_hits": 47,
+  "direction_accuracy_pct": 55.29,
+  "by_horizon": {
+    "1": {
+      "directional": 26,
+      "hits": 11,
+      "accuracy_pct": 42.31,
+      "pending": 3,
+      "outcomes_including_abstentions": 399,
+      "fired_coverage_pct": 6.52,
+      "gross_policy_return_mean_pct": 0.009836,
+      "cost_adjusted_return": null
+    },
+    "3": {
+      "directional": 25,
+      "hits": 12,
+      "accuracy_pct": 48.0,
+      "pending": 9,
+      "outcomes_including_abstentions": 393,
+      "fired_coverage_pct": 6.36,
+      "gross_policy_return_mean_pct": 0.013566,
+      "cost_adjusted_return": null
+    },
+    "6": {
+      "directional": 19,
+      "hits": 12,
+      "accuracy_pct": 63.16,
+      "pending": 18,
+      "outcomes_including_abstentions": 384,
+      "fired_coverage_pct": 4.95,
+      "gross_policy_return_mean_pct": 0.068148,
+      "cost_adjusted_return": null
+    },
+    "12": {
+      "directional": 15,
+      "hits": 12,
+      "accuracy_pct": 80.0,
+      "pending": 36,
+      "outcomes_including_abstentions": 366,
+      "fired_coverage_pct": 4.1,
+      "gross_policy_return_mean_pct": 0.141316,
+      "cost_adjusted_return": null
+    }
+  },
+  "by_probability_band": {
+    "low": {
+      "directional": 28,
+      "hits": 17,
+      "accuracy_pct": 60.71
+    },
+    "medium": {
+      "directional": 30,
+      "hits": 20,
+      "accuracy_pct": 66.67
+    },
+    "high": {
+      "directional": 27,
+      "hits": 10,
+      "accuracy_pct": 37.04
+    }
+  },
+  "calibration": [
+    {
+      "probability_band": "high",
+      "implied_mid": 0.7,
+      "empirical_hit_rate": 0.3704,
+      "n": 27,
+      "note": "Needs larger n before adjusting bands."
+    },
+    {
+      "probability_band": "low",
+      "implied_mid": 0.55,
+      "empirical_hit_rate": 0.6071,
+      "n": 28,
+      "note": "Needs larger n before adjusting bands."
+    },
+    {
+      "probability_band": "medium",
+      "implied_mid": 0.62,
+      "empirical_hit_rate": 0.6667000000000001,
+      "n": 30,
+      "note": "Needs larger n before adjusting bands."
+    }
+  ],
+  "limitations": [
+    "Shadow-only: forecasts never execute or alter production alerts.",
+    "Direction accuracy excludes ABSTAIN rows (abstain is tracked separately).",
+    "Gross policy return assigns zero return to abstentions and signs active returns by forecast direction; fees, spread, slippage, and funding are not included.",
+    "Adjacent issue times and overlapping horizons may not be independent observations.",
+    "Legacy evaluations lack stored baseline directions and abstention outcomes; benchmark coverage grows prospectively.",
+    "Probability bands are conservative priors pending walk-forward calibration.",
+    "Do not enable self-learning until calibration is stable out of sample."
+  ],
+  "benchmarks_by_horizon": {
+    "1": {
+      "always_up": {
+        "n": 399,
+        "hits": 170,
+        "accuracy_pct": 42.61
+      },
+      "always_down": {
+        "n": 399,
+        "hits": 228,
+        "accuracy_pct": 57.14
+      },
+      "persistence": {
+        "n": 398,
+        "hits": 190,
+        "accuracy_pct": 47.74
+      },
+      "outcome_n": 399,
+      "note": "Baselines use settled outcomes including abstentions where forward returns are available; persistence uses the last observed price move at issue time."
+    },
+    "3": {
+      "always_up": {
+        "n": 393,
+        "hits": 167,
+        "accuracy_pct": 42.49
+      },
+      "always_down": {
+        "n": 393,
+        "hits": 226,
+        "accuracy_pct": 57.51
+      },
+      "persistence": {
+        "n": 392,
+        "hits": 179,
+        "accuracy_pct": 45.66
+      },
+      "outcome_n": 393,
+      "note": "Baselines use settled outcomes including abstentions where forward returns are available; persistence uses the last observed price move at issue time."
+    },
+    "6": {
+      "always_up": {
+        "n": 384,
+        "hits": 124,
+        "accuracy_pct": 32.29
+      },
+      "always_down": {
+        "n": 384,
+        "hits": 260,
+        "accuracy_pct": 67.71
+      },
+      "persistence": {
+        "n": 383,
+        "hits": 187,
+        "accuracy_pct": 48.83
+      },
+      "outcome_n": 384,
+      "note": "Baselines use settled outcomes including abstentions where forward returns are available; persistence uses the last observed price move at issue time."
+    },
+    "12": {
+      "always_up": {
+        "n": 366,
+        "hits": 74,
+        "accuracy_pct": 20.22
+      },
+      "always_down": {
+        "n": 366,
+        "hits": 292,
+        "accuracy_pct": 79.78
+      },
+      "persistence": {
+        "n": 365,
+        "hits": 202,
+        "accuracy_pct": 55.34
+      },
+      "outcome_n": 366,
+      "note": "Baselines use settled outcomes including abstentions where forward returns are available; persistence uses the last observed price move at issue time."
+    }
+  }
+}
