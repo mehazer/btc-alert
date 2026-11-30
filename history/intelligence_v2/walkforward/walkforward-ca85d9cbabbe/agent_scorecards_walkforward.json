@@ -1,0 +1,69 @@
+{
+  "evaluated_at": "2026-11-30T14:55:19.032996+00:00",
+  "phase": 7,
+  "schema_version": 2,
+  "horizons": [
+    1,
+    3,
+    6,
+    12,
+    24
+  ],
+  "decisions_total": 411,
+  "settled_evaluation_rows": 1917,
+  "agents": {
+    "technical": {
+      "agent": "technical",
+      "samples": 482,
+      "hits": 226,
+      "primary_metric": "direction_accuracy_pct",
+      "primary_metric_pct": 46.89,
+      "by_state": {
+        "unknown": {
+          "n": 482,
+          "hits": 226,
+          "accuracy_pct": 46.89
+        }
+      },
+      "notes": [
+        "Counts only settled horizons with an up/down signal.",
+        "Grouped by technical.state recorded at decision time."
+      ]
+    },
+    "risk": {
+      "agent": "risk",
+      "samples": 950,
+      "hits": 630,
+      "primary_metric": "warning_support_pct",
+      "primary_metric_pct": 66.32,
+      "low_risk_samples": 0,
+      "false_calm_count": 0,
+      "false_calm_pct": null,
+      "notes": [
+        "Warning support: guarded/medium/high/veto with >=1% adverse excursion.",
+        "False calm: low risk with later >=2% adverse excursion."
+      ]
+    },
+    "challenge": {
+      "agent": "challenge",
+      "samples": 0,
+      "fail_samples": 0,
+      "warn_samples": 0,
+      "pass_samples": 0,
+      "hits": 0,
+      "primary_metric": "fail_useful_pct",
+      "primary_metric_pct": null,
+      "pass_error_pct": null,
+      "notes": [
+        "fail_useful: challenge=fail and bad outcome.",
+        "pass_error: challenge=pass but direction wrong."
+      ]
+    }
+  },
+  "limitations": [
+    "Agent scorecards require settled horizons; early runs stay empty.",
+    "Metrics are descriptive calibration aids."
+  ],
+  "evaluation_mode": "walkforward_backtest",
+  "walkforward_batch_id": "walkforward-ca85d9cbabbe"
+}
