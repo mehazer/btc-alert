@@ -28,7 +28,7 @@
 <script>
 const REPO='mehazer/btc-alert',BRANCH='main';
 const $=id=>document.getElementById(id);
-const esc=v=>String(v??'—').replace(/[&<>"']/g,c=>({'&':'&','<':'<','>':'>','"':'"',"'":'&#39;'}[c]));
+const esc=v=>String(v??'—').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const raw=p=>`https://raw.githubusercontent.com/${REPO}/${BRANCH}/${p}?t=${Date.now()}`;
 async function json(p){const r=await fetch(raw(p));if(!r.ok)throw Error(`${p} (${r.status})`);return r.json()}
 function n(v,d=2){return v==null?'—':Number(v).toLocaleString('en-US',{maximumFractionDigits:d})}
