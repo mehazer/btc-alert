@@ -1049,7 +1049,11 @@
       "news_sentiment": 3.9,
       "social_sentiment": 40.7
     },
-    "settled": false
+    "settled": true,
+    "settled_at": "2026-12-02T05:25:47.037184+00:00",
+    "actual_direction": "down",
+    "forward_return_pct": -0.2547,
+    "direction_hit": false
   },
   {
     "prediction_id": "ma-20261130T145509Z",
@@ -1104,6 +1108,34 @@
       "price_change_pct": 1.60105,
       "news_sentiment": 11.7,
       "social_sentiment": 59.7
+    },
+    "settled": false
+  },
+  {
+    "prediction_id": "ma-20261202T052547Z",
+    "issued_at": "2026-12-02T05:25:47.035893+00:00",
+    "entry_price": 59860.18,
+    "state": "NEUTRAL",
+    "predicted_direction": "flat",
+    "bias_score": -5,
+    "confidence": 93,
+    "active_signals": {
+      "rsi": true,
+      "fear_greed": true,
+      "funding": true,
+      "oi_price": true,
+      "price": true,
+      "news": true,
+      "social": true
+    },
+    "inputs": {
+      "rsi": 48.426539858787336,
+      "fear_greed_value": 12,
+      "funding_rate": 5.20604093997e-05,
+      "oi_change_pct": -1.783016,
+      "price_change_pct": 0.274489,
+      "news_sentiment": 9.0,
+      "social_sentiment": 43.6
     },
     "settled": false
   }
