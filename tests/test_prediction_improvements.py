@@ -6,6 +6,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 import alert_bot
+from alert_bot import prediction_history_lines
 from intelligence_v2.contracts import ForecastHorizonBand, ForecastRecord
 from intelligence_v2.forecast_eval import build_forecast_scorecard, evaluate_forecast
 from intelligence_v2.trend_volume_candidate import make_candidate, process_candidates
@@ -67,6 +68,33 @@ class CompletedCandleTests(unittest.TestCase):
         with patch.object(alert_bot.requests, "get", side_effect=[Response({"oi": ""}), Response({"fundingRate": None})]):
             self.assertEqual(alert_bot.fetch_okx("BTCUSDT"), (None, None))
 
+    def test_process_formats_latest_closed_bar_not_forming_bar(self):
+        captured = []
+        base = int(datetime(2026, 1, 1, tzinfo=timezone.utc).timestamp() * 1000)
+        closed_rows = [
+            {"price": 1000.0, "volume": 10.0, "oi": None, "bar_open_ts": base,
+             "bar_close_ts": base + 4 * 3600_000 - 1, "captured_at_ms": base + 4 * 3600_000,
+             "bar_complete": True},
+            {"price": 1010.0, "volume": 20.0, "oi": None, "bar_open_ts": base + 4 * 3600_000,
+             "bar_close_ts": base + 8 * 3600_000 - 1, "captured_at_ms": base + 8 * 3600_000,
+             "bar_complete": True},
+        ]
+        forming = {"price": 9999.0, "volume": 999.0, "oi": None,
+                   "bar_open_ts": base + 8 * 3600_000,
+                   "bar_close_ts": base + 12 * 3600_000 - 1,
+                   "captured_at_ms": base + 9 * 3600_000, "bar_complete": False}
+        with tempfile.TemporaryDirectory() as temp:
+            with patch.object(alert_bot, "HISTORY_DIR", Path(temp)), \
+                 patch.object(alert_bot, "fetch_binance", return_value=(closed_rows + [forming], [1000.0, 1010.0, 9999.0])), \
+                 patch.object(alert_bot, "fetch_okx", return_value=(500.0, 0.0)), \
+                 patch.object(alert_bot, "send_telegram", side_effect=lambda text: captured.append(text) or True):
+                alert_bot.process("BTCUSDT", None, None)
+        self.assertEqual(len(captured), 1)
+        self.assertIn("BTCUSDT · 4h · 2026-01-01 08:00 UTC", captured[0])
+        self.assertIn("• Price: Rising — +1.00%", captured[0])
+        self.assertIn("Volume: Climactic (2.00x avg)", captured[0])
+        self.assertNotIn("9,999.00", captured[0])
+
 
 class ForecastBaselineTests(unittest.TestCase):
     def test_abstention_keeps_market_outcome_for_baselines(self):
@@ -108,6 +136,73 @@ class ForecastBaselineTests(unittest.TestCase):
         self.assertEqual(h["fired_coverage_pct"], 50.0)
         self.assertEqual(h["gross_policy_return_mean_pct"], 0.5)
         self.assertEqual(score.benchmarks_by_horizon["1"]["always_up"]["accuracy_pct"], 50.0)
+
+
+class TelegramPredictionSummaryTests(unittest.TestCase):
+    def test_renders_plain_language_shadow_summary_and_baseline_comparison(self):
+        with tempfile.TemporaryDirectory() as temp:
+            v2 = Path(temp, "intelligence_v2")
+            v2.mkdir()
+            Path(v2, "forecast_scorecard.json").write_text(json.dumps({
+                "evaluated_at": "2026-11-22T17:13:00+00:00",
+                "directional_settled": 10,
+                "directional_hits": 6,
+                "direction_accuracy_pct": 60.0,
+                "abstain_count": 5,
+                "abstain_rate_pct": 33.3,
+                "by_horizon": {
+                    "1": {"directional": 4, "hits": 2, "accuracy_pct": 50.0},
+                    "3": {"directional": 8, "hits": 4, "accuracy_pct": 50.0},
+                },
+                "benchmarks_by_horizon": {"1": {
+                    "always_up": {"n": 6, "accuracy_pct": 66.7},
+                    "always_down": {"n": 6, "accuracy_pct": 33.3},
+                    "persistence": {"n": 2, "accuracy_pct": 50.0},
+                }, "3": {
+                    "always_up": {"n": 8, "accuracy_pct": 62.5},
+                    "always_down": {"n": 8, "accuracy_pct": 37.5},
+                }},
+            }))
+            Path(v2, "trend_volume_candidate_ledger.json").write_text(json.dumps([
+                {"direction": "up"}, {"direction": "abstain"},
+            ]))
+            Path(v2, "trend_volume_candidate_evaluations.json").write_text(json.dumps([
+                {"status": "settled", "direction": "up", "forward_return_pct": 1.0,
+                 "direction_correct": True, "baseline_directions": {"persistence": "down"}},
+                {"status": "settled", "direction": "abstain", "forward_return_pct": -1.0,
+                 "direction_correct": None, "baseline_directions": {"persistence": "up"}},
+            ]))
+            lines = prediction_history_lines(temp)
+            text = "\n".join(lines)
+            self.assertIn("4h: got direction right 50% of the time (4 forecasts)", text)
+            self.assertIn("It sat out 33% of forecasts", text)
+            self.assertIn("always-guess-up/down: 67% / 33%", text)
+            self.assertIn("Trend/volume test (shadow-only): right 100% on 1 calls", text)
+
+    def test_card_restores_familiar_sections_and_uses_closed_bar_timestamp(self):
+        with tempfile.TemporaryDirectory() as temp:
+            Path(temp, "intelligence_v2").mkdir()
+            base = int(datetime(2026, 1, 1, tzinfo=timezone.utc).timestamp() * 1000)
+            history = [{
+                "price": 100 + i / 10,
+                "volume": 20.0,
+                "bar_close_ts": base + (i + 1) * 4 * 3600_000 - 1,
+            } for i in range(21)]
+            with patch.object(alert_bot, "HISTORY_DIR", Path(temp)):
+                card = alert_bot.build_card(
+                    "BTCUSDT", history, [row["price"] for row in history],
+                    500.0, 0.00001, None, None, prev_oi=500.0,
+                )
+            self.assertIn("BTCUSDT · 4h · 2026-01-04 12:00 UTC", card)
+            self.assertIn("Stance: Wait — no clear edge", card)
+            self.assertIn("Figures:", card)
+            self.assertIn("• Price:", card)
+            self.assertIn("S/R:", card)
+            self.assertIn("Volume: Normal (1.00x avg)", card)
+            self.assertIn("Market: Regime:", card)
+            self.assertIn("Why:", card)
+            self.assertIn("Watch:", card)
+            self.assertIn("Note: Mechanism read, not a trade signal.", card)
 
 
 class TrendVolumeCandidateTests(unittest.TestCase):

@@ -191,8 +191,71 @@ def classify(price_chg, oi_chg, vol_ratio, funding):
     return "Range / no clear mechanism", None, "Low"
 
 
+def _read_json_file(path, default):
+    try:
+        with open(path, "r", encoding="utf-8") as handle:
+            return json.load(handle)
+    except (FileNotFoundError, json.JSONDecodeError, OSError):
+        return default
+
+
+def _rate_text(row):
+    if not isinstance(row, dict) or row.get("accuracy_pct") is None:
+        n = (row.get("n") or 0) if isinstance(row, dict) else 0
+        return f"n/a (n={n})"
+    return f"{float(row['accuracy_pct']):.1f}% (n={int(row.get('n') or 0)})"
+
+
+def prediction_history_lines(history_dir=None):
+    """Explain pooled shadow results in short, user-friendly language."""
+    v2_dir = Path(history_dir or HISTORY_DIR) / "intelligence_v2"
+    scorecard = _read_json_file(v2_dir / "forecast_scorecard.json", {})
+    summaries = []
+    for bars, label in (("1", "4h"), ("3", "12h"), ("6", "24h"), ("12", "48h")):
+        result = (scorecard.get("by_horizon") or {}).get(bars) or {}
+        n, accuracy = int(result.get("directional") or 0), result.get("accuracy_pct")
+        if n and accuracy is not None:
+            summaries.append(f"{label}: got direction right {float(accuracy):.0f}% of the time ({n} forecasts)")
+    abstain = scorecard.get("abstain_rate_pct")
+    if summaries:
+        text = "Prediction history (shadow-only; not a trade signal): " + "; ".join(summaries[:2]) + "."
+        if abstain is not None:
+            text += f" It sat out {float(abstain):.0f}% of forecasts."
+        lines = [text]
+        bases = scorecard.get("benchmarks_by_horizon") or {}
+        comparisons = []
+        for bars, label in (("1", "4h"), ("3", "12h")):
+            row = bases.get(bars) or {}
+            up = (row.get("always_up") or {}).get("accuracy_pct")
+            down = (row.get("always_down") or {}).get("accuracy_pct")
+            if up is not None and down is not None:
+                comparisons.append(f"{label} simple always-guess-up/down: {float(up):.0f}% / {float(down):.0f}%")
+        if comparisons:
+            lines.append("For comparison, " + "; ".join(comparisons) + ".")
+    else:
+        lines = ["Prediction history (shadow-only): no scored results yet; not a trade signal."]
+
+    predictions = _read_json_file(v2_dir / "trend_volume_candidate_ledger.json", [])
+    evaluations = _read_json_file(v2_dir / "trend_volume_candidate_evaluations.json", [])
+    predictions = predictions if isinstance(predictions, list) else []
+    evaluations = evaluations if isinstance(evaluations, list) else []
+    outcomes = [row for row in evaluations if isinstance(row, dict) and row.get("status") == "settled" and row.get("forward_return_pct") is not None]
+    directional = [row for row in outcomes if row.get("direction") in {"up", "down"}]
+    calls = sum(1 for row in predictions if isinstance(row, dict) and row.get("direction") in {"up", "down"})
+    if directional:
+        hits = sum(row.get("direction_correct") is True for row in directional)
+        lines.append(f"Trend/volume test (shadow-only): right {100 * hits / len(directional):.0f}% on {len(directional)} calls.")
+    else:
+        lines.append(f"Trend/volume test (shadow-only): not scored yet ({calls} calls; waiting for outcomes).")
+    return lines
+
+
 def build_card(symbol, history, closes, oi, funding, fg_val, fg_label, btc_chg=None, prev_oi=None):
-    now = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M")
+    close_ts = history[-1].get("bar_close_ts")
+    now = (
+        datetime.fromtimestamp((int(close_ts) + 1) / 1000, tz=timezone.utc).strftime("%Y-%m-%d %H:%M")
+        if close_ts is not None else datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M")
+    )
     price = history[-1]["price"]
     prev_price = history[-2]["price"] if len(history) >= 2 else price
     price_chg = pct(price, prev_price)
@@ -232,56 +295,56 @@ def build_card(symbol, history, closes, oi, funding, fg_val, fg_label, btc_chg=N
     def fnum(x, d=2):
         return f"{x:,.{d}f}" if isinstance(x, (int, float)) else "n/a"
 
-    def fchg(label, chg):
-        if chg is None:
+    def fchg(label, change):
+        if change is None:
             return f"{label}: n/a"
-        direction = "Rising" if chg > 0.3 else ("Falling" if chg < -0.3 else "Flat")
-        return f"{label}: {direction} — {chg:+.2f}%"
+        direction = "Rising" if change > 0.3 else ("Falling" if change < -0.3 else "Flat")
+        return f"{label}: {direction} — {change:+.2f}%"
 
-    vol_str = "Volume: n/a"
+    volume_text = "Volume: n/a"
     if vol_ratio is not None:
-        cls = "Climactic" if vol_ratio >= 2.0 else ("Increasing" if vol_ratio >= 1.35 else ("Decreasing" if vol_ratio <= 0.7 else "Normal"))
-        vol_str = f"Volume: {cls} ({vol_ratio:.2f}x avg)"
-
-    fund_str = "Funding: n/a"
-    if funding is not None:
-        fl = "Strongly Positive" if funding >= 0.0003 else ("Positive" if funding > 0.00005 else ("Strongly Negative" if funding <= -0.0003 else ("Negative" if funding < -0.00005 else "Neutral")))
-        fund_str = f"Funding: {fl} ({funding * 100:.4f}%)"
-
-    trend = "Bullish-leaning" if rsi_val and rsi_val >= 60 else ("Bearish-leaning" if rsi_val and rsi_val <= 40 else "Range / neutral")
-
+        category = "Climactic" if vol_ratio >= 2.0 else ("Increasing" if vol_ratio >= 1.35 else ("Decreasing" if vol_ratio <= 0.7 else "Normal"))
+        volume_text = f"Volume: {category} ({vol_ratio:.2f}x avg)"
+    if funding is None:
+        funding_text = "Funding: n/a"
+    else:
+        category = "Strongly Positive" if funding >= 0.0003 else ("Positive" if funding > 0.00005 else ("Strongly Negative" if funding <= -0.0003 else ("Negative" if funding < -0.00005 else "Neutral")))
+        funding_text = f"Funding: {category} ({funding * 100:.4f}%)"
+    trend = "Bullish-leaning" if rsi_val is not None and rsi_val >= 60 else ("Bearish-leaning" if rsi_val is not None and rsi_val <= 40 else "Range / neutral")
     lines = [f"{symbol} · {INTERVAL} · {now} UTC", f"Read: {primary}"]
     if secondary:
         lines.append(f"Also: {secondary}")
     lines += [
         f"Stance: {stance}", f"Drop-risk: {risk}", "", "Figures:",
         f"• Price: {fnum(price)}  |  RSI: {fnum(rsi_val, 1)}",
-        f"• S/R: {fnum(sup)} / {fnum(res)}",
-        f"• {fchg('Price', price_chg)}",
+        f"• S/R: {fnum(sup)} / {fnum(res)}", f"• {fchg('Price', price_chg)}",
         f"• OI: {fnum(oi, 0)}" + (f"  ({oi_chg:+.2f}%)" if oi_chg is not None else "  (chg n/a — need 2 runs)"),
-        f"• {vol_str}", f"• {fund_str}", f"• Trend: {trend}",
+        f"• {volume_text}", f"• {funding_text}", f"• Trend: {trend}",
     ]
-    if symbol != PRIMARY and btc_chg is not None and price_chg is not None:
-        rel = price_chg - btc_chg
-        rel_l = "Outperforming" if rel > 1 else ("Underperforming" if rel < -1 else "Similar")
-        lines.append(f"• vs BTC: {rel_l} (BTC {btc_chg:+.2f}%)")
-    ctx = [f"Regime: {regime}", f"Pressure: {pressure}"]
+    if symbol != PRIMARY and btc_chg is not None:
+        if price_chg is not None:
+            relative = price_chg - btc_chg
+            relative_label = "Outperforming" if relative > 1 else ("Underperforming" if relative < -1 else "Similar")
+            lines.append(f"• vs BTC: {relative_label} (BTC {btc_chg:+.2f}%)")
+    market = [f"Regime: {regime}", f"Pressure: {pressure}"]
     if symbol == PRIMARY and fg_val is not None:
-        ctx.append(f"F&G: {fg_val} ({fg_label or 'n/a'})")
-    lines += ["", "Market: " + " | ".join(ctx), "", "Why:"]
+        market.append(f"F&G: {fg_val} ({fg_label or 'n/a'})")
+    lines += ["", "Market: " + " | ".join(market), "", "Why:"]
     if primary == "Fresh long buildup":
         lines.append("• Price up with OI expansion → leveraged participation / new longs.")
     elif primary == "Short covering":
-        lines.append("• Price up while OI contracts → classic short covering footprint.")
+        lines.append("• Price up while OI contracts → short covering.")
     elif primary == "Long liquidation":
         lines.append("• Price down with OI contraction on volume → long unwinding.")
     elif primary == "Fresh short buildup":
         lines.append("• Price down with OI expansion → fresh short positioning.")
     else:
-        lines.append(f"• Classified from price/OI/volume as {primary}." if oi_chg is not None else f"• Classified mainly from price + volume ({primary}); OI change not yet available.")
+        lines.append(f"• Classified from price/OI/volume as {primary}.")
     if risk in ("High", "Moderate"):
-        lines += ["", f"Risk driver: {'Sharp OI + positive funding' if (oi_chg or 0) > 3 else 'Participation / funding imbalance'}"]
-    lines += ["", "Watch: Crowded positioning — watch for flush or rejection." if risk == "High" else ("Watch: Wait for clearer price + OI agreement before acting." if primary == "Range / no clear mechanism" else "Watch: Price holds key level; OI does not spike vertically."), "", "Note: Mechanism read, not a trade signal."]
+        driver = "Sharp OI + positive funding" if (oi_chg or 0) > 3 else "Participation / funding imbalance"
+        lines += ["", f"Risk driver: {driver}"]
+    watch = "Crowded positioning — watch for flush or rejection." if risk == "High" else ("Wait for clearer price + OI agreement before acting." if primary == "Range / no clear mechanism" else "Price holds key level; OI does not spike vertically.")
+    lines += ["", f"Watch: {watch}", "", *prediction_history_lines(), "", "Note: Mechanism read, not a trade signal."]
     return "\n".join(lines)
 
 
@@ -414,7 +477,7 @@ def process(symbol, fg_val, fg_label, btc_chg=None, trending_data=None):
     rsi_val = rsi(closed_closes, RSI_PERIOD)
 
     print(f"  OI now={oi} prev={prev_oi} chg={pct(oi, prev_oi) if oi is not None and prev_oi not in (None, 0) else None}")
-    text = build_card(symbol, history, all_closes, oi, funding, fg_val, fg_label, btc_chg=btc_chg, prev_oi=prev_oi)
+    text = build_card(symbol, closed_history, closed_closes, oi, funding, fg_val, fg_label, btc_chg=btc_chg, prev_oi=prev_oi)
     trending_line = trending.format_line(trending_data)
     if trending_line:
         text = f"{text}\n\n{trending_line}"
