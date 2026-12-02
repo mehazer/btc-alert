@@ -8,6 +8,31 @@ conclusion can be audited later.
 This repository does not trade. It observes, records, and evaluates its own
 forecasts.
 
+## Current operational status — 2026-12-02
+
+- **GitHub Pages:** live at [Crypto Watch](https://mehazer.github.io/btc-alert/),
+  published from `main:/docs` with HTTPS enforced. The latest Pages build and
+  deployment completed successfully at 06:17 UTC from commit `4fb32a1`
+  ([workflow run](https://github.com/mehazer/btc-alert/actions/runs/46823428024)).
+- **Dashboard:** the inline JavaScript syntax error that left all cards at
+  “Loading…” has been fixed. `docs/index.html` also now HTML-escapes dynamic
+  values correctly. Live browser verification showed no remaining loading
+  placeholders and a populated market timestamp of 02 Dec, 03:59 UTC.
+- **Data endpoints:** dashboard JSON is fetched from the repository's
+  `raw.githubusercontent.com` `main` URLs, not from Pages `/history/` paths.
+  The required market, BTC history, calibration, compact scorecard, social and
+  macro JSON endpoints returned HTTP 200 and parsed successfully. A 404 at
+  `https://mehazer.github.io/btc-alert/history/...` is therefore expected.
+- **Pipeline:** the latest scheduled market pipeline completed successfully at
+  05:25 UTC ([workflow run](https://github.com/mehazer/btc-alert/actions/runs/46816954257)).
+  The displayed market timestamp is the last market-data update, not the Pages
+  deployment time; freshness follows the four-hour pipeline cadence.
+- **Branches:** all five feature/documentation branches were merged into `main`
+  after verifying their branch tips were contained in its history, then deleted.
+  `main` is the only remaining branch.
+- **Validation:** 55 tests passed; Python compilation, inline JavaScript syntax,
+  and all four workflow YAML files were checked successfully.
+
 ## Two layers, one boundary
 
 | Layer | What runs | Sends Telegram | Changes its own weights |

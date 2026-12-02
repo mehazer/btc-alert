@@ -5,6 +5,40 @@ script. It is kept because the weakness analysis below still applies. Facts that
 have changed since are marked *(updated)* and the current entry point is
 `README.md`.
 
+## Current handover — 2026-12-02
+
+This section supersedes older operational-status statements elsewhere in this
+historical snapshot.
+
+- **Live dashboard:** [Crypto Watch on GitHub Pages](https://mehazer.github.io/btc-alert/).
+  Pages is configured for `main:/docs` with HTTPS enforced. The latest successful
+  Pages deployment was at 06:17 UTC from `4fb32a1`
+  ([deployment workflow](https://github.com/mehazer/btc-alert/actions/runs/46823428024)).
+- **Dashboard repair:** the `loadCalibration()` string-literal syntax error that
+  prevented the entire inline script from running is fixed. The `esc()` helper's
+  HTML entity map is also corrected. A headless Chromium check of the published
+  page populated its cards, showed `Last market update: 02 Dec, 03:59 UTC`, and
+  found zero remaining “Loading…” placeholders.
+- **Data source and freshness:** the static page fetches committed JSON from
+  `raw.githubusercontent.com/mehazer/btc-alert/main/...`; it does not serve the
+  `history/` directory from the Pages hostname. The checked market, BTC history,
+  calibration, compact dashboard snapshot, promotion report, StockTwits, and FRED
+  URLs returned HTTP 200 and valid JSON. Market freshness follows the scheduled
+  four-hour pipeline, not the Pages deploy cadence. The latest scheduled pipeline
+  run was successful at 05:25 UTC
+  ([pipeline workflow](https://github.com/mehazer/btc-alert/actions/runs/46816954257)).
+- **Repository consolidation:** the former `docs/consistency`,
+  `feat/measurement-baselines`, `feat/trending-coins`,
+  `feature/intelligence-v2-shadow`, and
+  `manus/closed-bars-baselines-shadow-candidate` branches were merged into
+  `main` after ancestry verification and then deleted. `main` is the only branch.
+- **Verification:** 55 unit tests passed; Python modules compiled; dashboard
+  JavaScript and all four workflow YAML files passed syntax/parse checks.
+
+Use `README.md` for the current workflow, setup, data-store, and documentation
+map. The inventory and risk analysis below remain useful context but may not
+reflect every later module-level change.
+
 ## 1. What this system is
 
 `btc-alert` collects public crypto market data — Binance spot candles, OKX
