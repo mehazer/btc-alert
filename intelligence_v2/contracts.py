@@ -194,6 +194,8 @@ class EvaluationRecord:
     risk_warning_supported: Optional[bool]
     confidence: int
     notes: List[str]
+    neutral_band_pct: Optional[float] = None
+    outcome_label: Optional[str] = None  # up, down, neutral
 
 
 @dataclass(frozen=True)
@@ -215,6 +217,9 @@ class Scorecard:
     by_decision: Dict[str, Dict[str, int]]
     limitations: List[str]
     records: List[EvaluationRecord] = field(default_factory=list)
+    measurement: Dict[str, Any] = field(default_factory=dict)
+    baselines: Dict[str, Any] = field(default_factory=dict)
+    reliability: Dict[str, Any] = field(default_factory=dict)
 
 
 @dataclass(frozen=True)
@@ -336,6 +341,8 @@ class ForecastEvaluation:
     invalidated: Optional[bool]
     notes: List[str]
     baseline_directions: Dict[str, str] = field(default_factory=dict)
+    neutral_band_pct: Optional[float] = None
+    outcome_label: Optional[str] = None
 
 
 @dataclass(frozen=True)
@@ -356,6 +363,8 @@ class ForecastScorecard:
     calibration: List[Dict[str, Any]]
     limitations: List[str]
     benchmarks_by_horizon: Dict[str, Dict[str, Any]] = field(default_factory=dict)
+    reliability: Dict[str, Any] = field(default_factory=dict)
+    baselines: Dict[str, Any] = field(default_factory=dict)
 
 
 @dataclass(frozen=True)
