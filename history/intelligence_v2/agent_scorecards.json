@@ -1,5 +1,5 @@
 {
-  "evaluated_at": "2026-12-05T02:16:32.658692+00:00",
+  "evaluated_at": "2026-12-05T12:56:58.886718+00:00",
   "phase": 7,
   "schema_version": 2,
   "horizons": [
@@ -9,15 +9,15 @@
     12,
     24
   ],
-  "decisions_total": 445,
-  "settled_evaluation_rows": 1990,
+  "decisions_total": 450,
+  "settled_evaluation_rows": 2015,
   "agents": {
     "technical": {
       "agent": "technical",
-      "samples": 537,
-      "hits": 193,
+      "samples": 549,
+      "hits": 194,
       "primary_metric": "direction_accuracy_pct",
-      "primary_metric_pct": 35.94,
+      "primary_metric_pct": 35.34,
       "by_state": {
         "unknown": {
           "n": 10,
@@ -25,19 +25,19 @@
           "accuracy_pct": 90.0
         },
         "weakening-participation": {
-          "n": 54,
-          "hits": 47,
-          "accuracy_pct": 87.04
+          "n": 55,
+          "hits": 48,
+          "accuracy_pct": 87.27
         },
         "fresh-long-buildup": {
-          "n": 170,
+          "n": 176,
           "hits": 46,
-          "accuracy_pct": 27.06
+          "accuracy_pct": 26.14
         },
         "short-covering": {
-          "n": 303,
+          "n": 308,
           "hits": 91,
-          "accuracy_pct": 30.03
+          "accuracy_pct": 29.55
         }
       },
       "notes": [
@@ -47,13 +47,13 @@
     },
     "risk": {
       "agent": "risk",
-      "samples": 618,
-      "hits": 456,
+      "samples": 634,
+      "hits": 471,
       "primary_metric": "warning_support_pct",
-      "primary_metric_pct": 73.79,
-      "low_risk_samples": 1351,
-      "false_calm_count": 873,
-      "false_calm_pct": 64.62,
+      "primary_metric_pct": 74.29,
+      "low_risk_samples": 1360,
+      "false_calm_count": 882,
+      "false_calm_pct": 64.85,
       "notes": [
         "Warning support: guarded/medium/high/veto with >=1% adverse excursion.",
         "False calm: low risk with later >=2% adverse excursion."
@@ -61,9 +61,9 @@
     },
     "challenge": {
       "agent": "challenge",
-      "samples": 1965,
+      "samples": 1990,
       "fail_samples": 0,
-      "warn_samples": 1965,
+      "warn_samples": 1990,
       "pass_samples": 0,
       "hits": 0,
       "primary_metric": "fail_useful_pct",
