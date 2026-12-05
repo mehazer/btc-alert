@@ -1,6 +1,6 @@
 {
   "agent": "ledger-evaluator",
-  "evaluated_at": "2026-12-04T16:40:32.408214+00:00",
+  "evaluated_at": "2026-12-05T02:16:36.813559+00:00",
   "horizons": [
     1,
     3,
@@ -8,9 +8,9 @@
     12,
     24
   ],
-  "decisions_total": 426,
-  "records_total": 2130,
-  "settled_records": 1992,
+  "decisions_total": 429,
+  "records_total": 2145,
+  "settled_records": 2007,
   "pending_records": 138,
   "directional_records": 328,
   "directional_hits": 140,
@@ -20,9 +20,9 @@
   "balanced_accuracy_pct": 48.63,
   "base_rate_up_pct": 22.56,
   "neutral_rate_pct": 36.06,
-  "guarded_records": 978,
-  "supported_risk_warnings": 650,
-  "risk_warning_support_pct": 66.46,
+  "guarded_records": 982,
+  "supported_risk_warnings": 654,
+  "risk_warning_support_pct": 66.6,
   "by_decision": {
     "PAPER_PLAN": {
       "records": 825,
@@ -30,38 +30,38 @@
       "pending": 0
     },
     "ALERT": {
-      "records": 1305,
-      "settled": 1167,
+      "records": 1320,
+      "settled": 1182,
       "pending": 138
     }
   },
   "by_horizon": {
     "1": {
-      "settled": 423,
+      "settled": 426,
       "directional": 54,
       "hits": 28,
       "accuracy_pct": 51.85
     },
     "3": {
-      "settled": 417,
+      "settled": 420,
       "directional": 59,
       "hits": 21,
       "accuracy_pct": 35.59
     },
     "6": {
-      "settled": 408,
+      "settled": 411,
       "directional": 71,
       "hits": 35,
       "accuracy_pct": 49.3
     },
     "12": {
-      "settled": 390,
+      "settled": 393,
       "directional": 75,
       "hits": 27,
       "accuracy_pct": 36.0
     },
     "24": {
-      "settled": 354,
+      "settled": 357,
       "directional": 69,
       "hits": 29,
       "accuracy_pct": 42.03
@@ -72,15 +72,15 @@
       "scheme": "volatility_scaled_neutral_band",
       "band_k": 0.5,
       "bands_observed": {
-        "count": 1992,
-        "median_pct": 2.0193
+        "count": 2007,
+        "median_pct": 2.0238
       },
       "basis": "stdev of trailing 20 close-to-close returns, scaled by sqrt(horizon_bars)",
       "atr_note": "History rows carry no high/low, so ATR cannot be computed; close-to-close sigma is used instead."
     },
     "sample_window": {
       "first_decision_at": "2026-09-15T00:00:00.000020+00:00",
-      "last_decision_at": "2026-12-04T15:59:59.999161+00:00"
+      "last_decision_at": "2026-12-04T23:59:59.999162+00:00"
     },
     "symbols": [
       "BTCUSDT",
@@ -95,15 +95,15 @@
       12,
       24
     ],
-    "records": 2130,
-    "settled": 1992,
+    "records": 2145,
+    "settled": 2007,
     "directional": 328,
     "neutral_outcomes": 770,
     "unscored_outcomes": 0,
-    "directional_coverage_pct": 16.47,
+    "directional_coverage_pct": 16.34,
     "regime": {},
     "effective_sample_note": "Rows are not independent trials: horizons overlap in time, several decisions share a run, and all rows fall inside one regime. Treat n as an upper bound on independent evidence.",
-    "decisions": 426
+    "decisions": 429
   },
   "baselines": {},
   "reliability": {
@@ -153,5 +153,5 @@
   "schema_version": 3,
   "phase": 7,
   "evaluation_mode": "walkforward_backtest",
-  "walkforward_batch_id": "walkforward-a83a1fe08215"
+  "walkforward_batch_id": "walkforward-b64931416aa8"
 }
