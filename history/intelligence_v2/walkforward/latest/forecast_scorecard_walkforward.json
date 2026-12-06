@@ -1,24 +1,24 @@
 {
   "agent": "forecast-scorecard",
-  "evaluated_at": "2026-12-05T22:37:00.566387+00:00",
-  "forecasts_total": 435,
-  "active_forecasts": 36,
+  "evaluated_at": "2026-12-06T05:54:07.252202+00:00",
+  "forecasts_total": 438,
+  "active_forecasts": 39,
   "abstain_count": 399,
-  "abstain_rate_pct": 91.72,
-  "settled_rows": 128,
+  "abstain_rate_pct": 91.1,
+  "settled_rows": 131,
   "pending_rows": 66,
-  "directional_settled": 86,
-  "directional_hits": 51,
-  "direction_accuracy_pct": 59.3,
+  "directional_settled": 89,
+  "directional_hits": 54,
+  "direction_accuracy_pct": 60.67,
   "by_horizon": {
     "1": {
       "directional": 21,
       "hits": 11,
       "accuracy_pct": 52.38,
       "pending": 3,
-      "outcomes_including_abstentions": 432,
-      "fired_coverage_pct": 8.33,
-      "gross_policy_return_mean_pct": 0.047859,
+      "outcomes_including_abstentions": 435,
+      "fired_coverage_pct": 8.28,
+      "gross_policy_return_mean_pct": 0.047529,
       "cost_adjusted_return": null
     },
     "3": {
@@ -26,19 +26,19 @@
       "hits": 14,
       "accuracy_pct": 58.33,
       "pending": 9,
-      "outcomes_including_abstentions": 426,
-      "fired_coverage_pct": 8.45,
-      "gross_policy_return_mean_pct": 0.194699,
+      "outcomes_including_abstentions": 429,
+      "fired_coverage_pct": 8.39,
+      "gross_policy_return_mean_pct": 0.193338,
       "cost_adjusted_return": null
     },
     "6": {
-      "directional": 20,
-      "hits": 11,
-      "accuracy_pct": 55.0,
+      "directional": 23,
+      "hits": 14,
+      "accuracy_pct": 60.87,
       "pending": 18,
-      "outcomes_including_abstentions": 417,
-      "fired_coverage_pct": 7.19,
-      "gross_policy_return_mean_pct": 0.031712,
+      "outcomes_including_abstentions": 420,
+      "fired_coverage_pct": 7.86,
+      "gross_policy_return_mean_pct": 0.138451,
       "cost_adjusted_return": null
     },
     "12": {
@@ -46,9 +46,9 @@
       "hits": 15,
       "accuracy_pct": 71.43,
       "pending": 36,
-      "outcomes_including_abstentions": 399,
-      "fired_coverage_pct": 6.52,
-      "gross_policy_return_mean_pct": 0.155833,
+      "outcomes_including_abstentions": 402,
+      "fired_coverage_pct": 6.47,
+      "gross_policy_return_mean_pct": 0.15467,
       "cost_adjusted_return": null
     }
   },
@@ -59,9 +59,9 @@
       "accuracy_pct": 70.0
     },
     "medium": {
-      "directional": 31,
-      "hits": 25,
-      "accuracy_pct": 80.65
+      "directional": 34,
+      "hits": 28,
+      "accuracy_pct": 82.35
     },
     "high": {
       "directional": 35,
@@ -87,8 +87,8 @@
     {
       "probability_band": "medium",
       "implied_mid": 0.62,
-      "empirical_hit_rate": 0.8065000000000001,
-      "n": 31,
+      "empirical_hit_rate": 0.8234999999999999,
+      "n": 34,
       "note": "Needs larger n before adjusting bands."
     }
   ],
@@ -106,91 +106,91 @@
   "benchmarks_by_horizon": {
     "1": {
       "always_up": {
-        "n": 432,
-        "hits": 179,
-        "accuracy_pct": 41.44
+        "n": 435,
+        "hits": 182,
+        "accuracy_pct": 41.84
       },
       "always_down": {
-        "n": 432,
+        "n": 435,
         "hits": 252,
-        "accuracy_pct": 58.33
+        "accuracy_pct": 57.93
       },
       "persistence": {
-        "n": 431,
+        "n": 434,
         "hits": 207,
-        "accuracy_pct": 48.03
+        "accuracy_pct": 47.7
       },
-      "outcome_n": 432,
+      "outcome_n": 435,
       "note": "Baselines use settled outcomes including abstentions where forward returns are available; persistence uses the last observed price move at issue time."
     },
     "3": {
       "always_up": {
-        "n": 426,
-        "hits": 181,
-        "accuracy_pct": 42.49
+        "n": 429,
+        "hits": 182,
+        "accuracy_pct": 42.42
       },
       "always_down": {
-        "n": 426,
-        "hits": 245,
-        "accuracy_pct": 57.51
+        "n": 429,
+        "hits": 247,
+        "accuracy_pct": 57.58
       },
       "persistence": {
-        "n": 425,
-        "hits": 196,
-        "accuracy_pct": 46.12
+        "n": 428,
+        "hits": 198,
+        "accuracy_pct": 46.26
       },
-      "outcome_n": 426,
+      "outcome_n": 429,
       "note": "Baselines use settled outcomes including abstentions where forward returns are available; persistence uses the last observed price move at issue time."
     },
     "6": {
       "always_up": {
-        "n": 417,
+        "n": 420,
         "hits": 130,
-        "accuracy_pct": 31.18
+        "accuracy_pct": 30.95
       },
       "always_down": {
-        "n": 417,
-        "hits": 287,
-        "accuracy_pct": 68.82
+        "n": 420,
+        "hits": 290,
+        "accuracy_pct": 69.05
       },
       "persistence": {
-        "n": 416,
-        "hits": 205,
-        "accuracy_pct": 49.28
+        "n": 419,
+        "hits": 208,
+        "accuracy_pct": 49.64
       },
-      "outcome_n": 417,
+      "outcome_n": 420,
       "note": "Baselines use settled outcomes including abstentions where forward returns are available; persistence uses the last observed price move at issue time."
     },
     "12": {
       "always_up": {
-        "n": 399,
+        "n": 402,
         "hits": 85,
-        "accuracy_pct": 21.3
+        "accuracy_pct": 21.14
       },
       "always_down": {
-        "n": 399,
-        "hits": 314,
-        "accuracy_pct": 78.7
+        "n": 402,
+        "hits": 317,
+        "accuracy_pct": 78.86
       },
       "persistence": {
-        "n": 398,
-        "hits": 220,
-        "accuracy_pct": 55.28
+        "n": 401,
+        "hits": 223,
+        "accuracy_pct": 55.61
       },
-      "outcome_n": 399,
+      "outcome_n": 402,
       "note": "Baselines use settled outcomes including abstentions where forward returns are available; persistence uses the last observed price move at issue time."
     }
   },
   "reliability": {
-    "n": 86,
+    "n": 89,
     "buckets": [
       {
         "bucket_low": 0.4,
         "bucket_high": 0.6,
-        "n": 31,
-        "mean_stated": 0.552,
-        "observed_rate_pct": 77.42,
-        "gap_pct": 22.18
+        "n": 34,
+        "mean_stated": 0.556,
+        "observed_rate_pct": 79.41,
+        "gap_pct": 23.79
       },
       {
         "bucket_low": 0.6,
@@ -201,55 +201,55 @@
         "gap_pct": -16.85
       }
     ],
-    "brier_score": 0.2671,
-    "log_loss": 0.7317,
-    "ece": 0.1877,
-    "mean_stated": 0.621,
-    "observed_rate_pct": 59.3,
+    "brier_score": 0.2636,
+    "log_loss": 0.7245,
+    "ece": 0.1951,
+    "mean_stated": 0.62,
+    "observed_rate_pct": 60.67,
     "source": "forecast_probability_midpoint",
     "note": "Stated probability is the midpoint of probability_low/high for each horizon. Rates that track the stated probability are the only evidence that confidence means anything.",
-    "neutral_rate_pct": 32.81
+    "neutral_rate_pct": 32.06
   },
   "baselines": {
-    "n": 86,
+    "n": 89,
     "model": {
-      "n": 86,
-      "directional": 86,
-      "hits": 51,
-      "accuracy_pct": 59.3,
+      "n": 89,
+      "directional": 89,
+      "hits": 54,
+      "accuracy_pct": 60.67,
       "neutral": 0,
       "neutral_rate_pct": 0.0,
       "coverage_pct": 100.0,
-      "base_rate_up_pct": 20.93,
+      "base_rate_up_pct": 20.22,
       "recall_up_pct": 11.11,
-      "recall_down_pct": 72.06,
-      "balanced_accuracy_pct": 41.58,
+      "recall_down_pct": 73.24,
+      "balanced_accuracy_pct": 42.18,
       "name": "model"
     },
     "baselines": [
       {
-        "n": 86,
-        "directional": 86,
+        "n": 89,
+        "directional": 89,
         "hits": 18,
-        "accuracy_pct": 20.93,
+        "accuracy_pct": 20.22,
         "neutral": 0,
         "neutral_rate_pct": 0.0,
         "coverage_pct": 100.0,
-        "base_rate_up_pct": 20.93,
+        "base_rate_up_pct": 20.22,
         "recall_up_pct": 100.0,
         "recall_down_pct": 0.0,
         "balanced_accuracy_pct": 50.0,
         "name": "always_up"
       },
       {
-        "n": 86,
-        "directional": 86,
-        "hits": 68,
-        "accuracy_pct": 79.07,
+        "n": 89,
+        "directional": 89,
+        "hits": 71,
+        "accuracy_pct": 79.78,
         "neutral": 0,
         "neutral_rate_pct": 0.0,
         "coverage_pct": 100.0,
-        "base_rate_up_pct": 20.93,
+        "base_rate_up_pct": 20.22,
         "recall_up_pct": 0.0,
         "recall_down_pct": 100.0,
         "balanced_accuracy_pct": 50.0,
@@ -257,7 +257,7 @@
       }
     ],
     "best_baseline": "always_down",
-    "model_skill_vs_best_baseline_pct": -94.46,
+    "model_skill_vs_best_baseline_pct": -94.51,
     "note": "Forecast baselines use the same banded labels; persistence and EMA baselines live on the decision scorecard."
   }
 }

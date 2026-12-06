@@ -1,14 +1,14 @@
 {
   "version": 1,
-  "updated_at": "2026-12-05T22:36:48.193586+00:00",
+  "updated_at": "2026-12-06T05:53:54.527865+00:00",
   "signal_weights": {
-    "rsi": 0.4,
-    "fear_greed": 0.4,
-    "funding": 0.4,
-    "oi_price": 0.4,
-    "price": 0.4,
-    "news": 0.4,
-    "social": 0.4
+    "rsi": 0.43,
+    "fear_greed": 0.43,
+    "funding": 0.43,
+    "oi_price": 0.43,
+    "price": 0.43,
+    "news": 0.43,
+    "social": 0.43
   },
   "state_multipliers": {
     "unknown": {
@@ -30,23 +30,80 @@
       "advice": "downweight"
     },
     "short-covering": {
-      "multiplier": 0.877,
-      "samples": 308,
-      "accuracy_pct": 29.55,
+      "multiplier": 0.875,
+      "samples": 312,
+      "accuracy_pct": 29.17,
       "advice": "downweight"
     }
   },
   "metrics": {
-    "samples": 39,
-    "direction_accuracy": 10.3,
-    "hits": 4,
+    "samples": 40,
+    "direction_accuracy": 12.5,
+    "hits": 5,
     "trusted": true,
     "pending": 3,
     "horizon_bars": 3
   },
   "last_cycle": {
     "newly_settled": 1,
-    "weight_updates": []
+    "weight_updates": [
+      {
+        "signal": "rsi",
+        "old": 0.4,
+        "new": 0.43,
+        "samples": 1,
+        "hits": 1,
+        "hit_rate": 100.0
+      },
+      {
+        "signal": "fear_greed",
+        "old": 0.4,
+        "new": 0.43,
+        "samples": 1,
+        "hits": 1,
+        "hit_rate": 100.0
+      },
+      {
+        "signal": "funding",
+        "old": 0.4,
+        "new": 0.43,
+        "samples": 1,
+        "hits": 1,
+        "hit_rate": 100.0
+      },
+      {
+        "signal": "oi_price",
+        "old": 0.4,
+        "new": 0.43,
+        "samples": 1,
+        "hits": 1,
+        "hit_rate": 100.0
+      },
+      {
+        "signal": "price",
+        "old": 0.4,
+        "new": 0.43,
+        "samples": 1,
+        "hits": 1,
+        "hit_rate": 100.0
+      },
+      {
+        "signal": "news",
+        "old": 0.4,
+        "new": 0.43,
+        "samples": 1,
+        "hits": 1,
+        "hit_rate": 100.0
+      },
+      {
+        "signal": "social",
+        "old": 0.4,
+        "new": 0.43,
+        "samples": 1,
+        "hits": 1,
+        "hit_rate": 100.0
+      }
+    ]
   },
   "history": [
     {
@@ -2081,6 +2138,76 @@
         "samples": 39,
         "direction_accuracy": 10.3,
         "hits": 4,
+        "trusted": true,
+        "pending": 3,
+        "horizon_bars": 3
+      }
+    },
+    {
+      "at": "2026-12-06T05:53:54.527859+00:00",
+      "newly_settled": 1,
+      "weight_updates": [
+        {
+          "signal": "rsi",
+          "old": 0.4,
+          "new": 0.43,
+          "samples": 1,
+          "hits": 1,
+          "hit_rate": 100.0
+        },
+        {
+          "signal": "fear_greed",
+          "old": 0.4,
+          "new": 0.43,
+          "samples": 1,
+          "hits": 1,
+          "hit_rate": 100.0
+        },
+        {
+          "signal": "funding",
+          "old": 0.4,
+          "new": 0.43,
+          "samples": 1,
+          "hits": 1,
+          "hit_rate": 100.0
+        },
+        {
+          "signal": "oi_price",
+          "old": 0.4,
+          "new": 0.43,
+          "samples": 1,
+          "hits": 1,
+          "hit_rate": 100.0
+        },
+        {
+          "signal": "price",
+          "old": 0.4,
+          "new": 0.43,
+          "samples": 1,
+          "hits": 1,
+          "hit_rate": 100.0
+        },
+        {
+          "signal": "news",
+          "old": 0.4,
+          "new": 0.43,
+          "samples": 1,
+          "hits": 1,
+          "hit_rate": 100.0
+        },
+        {
+          "signal": "social",
+          "old": 0.4,
+          "new": 0.43,
+          "samples": 1,
+          "hits": 1,
+          "hit_rate": 100.0
+        }
+      ],
+      "metrics": {
+        "samples": 40,
+        "direction_accuracy": 12.5,
+        "hits": 5,
         "trusted": true,
         "pending": 3,
         "horizon_bars": 3
