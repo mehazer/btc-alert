@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06T16:49:39.874561+00:00",
+  "updated_at": "2026-12-07T01:45:19.927945+00:00",
   "signal_weights": {
     "rsi": 0.4,
     "fear_greed": 0.4,
@@ -18,27 +18,27 @@
       "advice": "upweight"
     },
     "weakening-participation": {
-      "multiplier": 1.224,
-      "samples": 55,
-      "accuracy_pct": 87.27,
+      "multiplier": 1.225,
+      "samples": 56,
+      "accuracy_pct": 87.5,
       "advice": "upweight"
     },
     "fresh-long-buildup": {
-      "multiplier": 0.857,
-      "samples": 176,
-      "accuracy_pct": 26.14,
+      "multiplier": 0.866,
+      "samples": 181,
+      "accuracy_pct": 27.62,
       "advice": "downweight"
     },
     "short-covering": {
-      "multiplier": 0.874,
-      "samples": 313,
-      "accuracy_pct": 29.07,
+      "multiplier": 0.873,
+      "samples": 319,
+      "accuracy_pct": 28.84,
       "advice": "downweight"
     }
   },
   "metrics": {
-    "samples": 41,
-    "direction_accuracy": 12.2,
+    "samples": 42,
+    "direction_accuracy": 11.9,
     "hits": 5,
     "trusted": true,
     "pending": 3,
@@ -46,64 +46,7 @@
   },
   "last_cycle": {
     "newly_settled": 1,
-    "weight_updates": [
-      {
-        "signal": "rsi",
-        "old": 0.43,
-        "new": 0.4,
-        "samples": 1,
-        "hits": 0,
-        "hit_rate": 0.0
-      },
-      {
-        "signal": "fear_greed",
-        "old": 0.43,
-        "new": 0.4,
-        "samples": 1,
-        "hits": 0,
-        "hit_rate": 0.0
-      },
-      {
-        "signal": "funding",
-        "old": 0.43,
-        "new": 0.4,
-        "samples": 1,
-        "hits": 0,
-        "hit_rate": 0.0
-      },
-      {
-        "signal": "oi_price",
-        "old": 0.43,
-        "new": 0.4,
-        "samples": 1,
-        "hits": 0,
-        "hit_rate": 0.0
-      },
-      {
-        "signal": "price",
-        "old": 0.43,
-        "new": 0.4,
-        "samples": 1,
-        "hits": 0,
-        "hit_rate": 0.0
-      },
-      {
-        "signal": "news",
-        "old": 0.43,
-        "new": 0.4,
-        "samples": 1,
-        "hits": 0,
-        "hit_rate": 0.0
-      },
-      {
-        "signal": "social",
-        "old": 0.43,
-        "new": 0.4,
-        "samples": 1,
-        "hits": 0,
-        "hit_rate": 0.0
-      }
-    ]
+    "weight_updates": []
   },
   "history": [
     {
@@ -2277,6 +2220,19 @@
       "metrics": {
         "samples": 41,
         "direction_accuracy": 12.2,
+        "hits": 5,
+        "trusted": true,
+        "pending": 3,
+        "horizon_bars": 3
+      }
+    },
+    {
+      "at": "2026-12-07T01:45:19.927940+00:00",
+      "newly_settled": 1,
+      "weight_updates": [],
+      "metrics": {
+        "samples": 42,
+        "direction_accuracy": 11.9,
         "hits": 5,
         "trusted": true,
         "pending": 3,
