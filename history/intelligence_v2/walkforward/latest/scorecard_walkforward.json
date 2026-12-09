@@ -1,6 +1,6 @@
 {
   "agent": "ledger-evaluator",
-  "evaluated_at": "2026-12-08T20:02:39.429683+00:00",
+  "evaluated_at": "2026-12-09T09:46:19.012883+00:00",
   "horizons": [
     1,
     3,
@@ -8,21 +8,21 @@
     12,
     24
   ],
-  "decisions_total": 453,
-  "records_total": 2265,
-  "settled_records": 2127,
+  "decisions_total": 456,
+  "records_total": 2280,
+  "settled_records": 2142,
   "pending_records": 138,
-  "directional_records": 363,
-  "directional_hits": 150,
-  "direction_accuracy_pct": 41.32,
-  "legacy_direction_accuracy_pct": 41.32,
-  "legacy_directional_records": 363,
-  "balanced_accuracy_pct": 48.92,
-  "base_rate_up_pct": 22.04,
-  "neutral_rate_pct": 34.48,
-  "guarded_records": 1053,
-  "supported_risk_warnings": 698,
-  "risk_warning_support_pct": 66.29,
+  "directional_records": 367,
+  "directional_hits": 151,
+  "direction_accuracy_pct": 41.14,
+  "legacy_direction_accuracy_pct": 41.14,
+  "legacy_directional_records": 367,
+  "balanced_accuracy_pct": 48.96,
+  "base_rate_up_pct": 22.07,
+  "neutral_rate_pct": 35.04,
+  "guarded_records": 1063,
+  "supported_risk_warnings": 703,
+  "risk_warning_support_pct": 66.13,
   "by_decision": {
     "PAPER_PLAN": {
       "records": 825,
@@ -30,41 +30,41 @@
       "pending": 0
     },
     "ALERT": {
-      "records": 1440,
-      "settled": 1302,
+      "records": 1455,
+      "settled": 1317,
       "pending": 138
     }
   },
   "by_horizon": {
     "1": {
-      "settled": 450,
+      "settled": 453,
       "directional": 59,
       "hits": 31,
       "accuracy_pct": 52.54
     },
     "3": {
-      "settled": 444,
+      "settled": 447,
       "directional": 65,
       "hits": 24,
       "accuracy_pct": 36.92
     },
     "6": {
-      "settled": 435,
-      "directional": 76,
-      "hits": 36,
-      "accuracy_pct": 47.37
+      "settled": 438,
+      "directional": 77,
+      "hits": 37,
+      "accuracy_pct": 48.05
     },
     "12": {
-      "settled": 417,
+      "settled": 420,
       "directional": 81,
       "hits": 29,
       "accuracy_pct": 35.8
     },
     "24": {
-      "settled": 381,
-      "directional": 82,
+      "settled": 384,
+      "directional": 85,
       "hits": 30,
-      "accuracy_pct": 36.59
+      "accuracy_pct": 35.29
     }
   },
   "measurement": {
@@ -72,15 +72,15 @@
       "scheme": "volatility_scaled_neutral_band",
       "band_k": 0.5,
       "bands_observed": {
-        "count": 2127,
-        "median_pct": 2.0853
+        "count": 2142,
+        "median_pct": 2.0938
       },
       "basis": "stdev of trailing 20 close-to-close returns, scaled by sqrt(horizon_bars)",
       "atr_note": "History rows carry no high/low, so ATR cannot be computed; close-to-close sigma is used instead."
     },
     "sample_window": {
       "first_decision_at": "2026-09-15T00:00:00.000020+00:00",
-      "last_decision_at": "2026-12-08T19:59:59.999170+00:00"
+      "last_decision_at": "2026-12-09T07:59:59.999171+00:00"
     },
     "symbols": [
       "BTCUSDT",
@@ -95,19 +95,19 @@
       12,
       24
     ],
-    "records": 2265,
-    "settled": 2127,
-    "directional": 363,
-    "neutral_outcomes": 787,
+    "records": 2280,
+    "settled": 2142,
+    "directional": 367,
+    "neutral_outcomes": 795,
     "unscored_outcomes": 0,
-    "directional_coverage_pct": 17.07,
+    "directional_coverage_pct": 17.13,
     "regime": {},
     "effective_sample_note": "Rows are not independent trials: horizons overlap in time, several decisions share a run, and all rows fall inside one regime. Treat n as an upper bound on independent evidence.",
-    "decisions": 453
+    "decisions": 456
   },
   "baselines": {},
   "reliability": {
-    "n": 363,
+    "n": 367,
     "buckets": [
       {
         "bucket_low": 0.0,
@@ -128,17 +128,17 @@
       {
         "bucket_low": 0.4,
         "bucket_high": 0.6,
-        "n": 186,
+        "n": 190,
         "mean_stated": 0.45,
-        "observed_rate_pct": 25.27,
-        "gap_pct": -19.73
+        "observed_rate_pct": 25.26,
+        "gap_pct": -19.74
       }
     ],
-    "brier_score": 0.3149,
-    "log_loss": 0.8629,
-    "ece": 0.2868,
-    "mean_stated": 0.354,
-    "observed_rate_pct": 41.32,
+    "brier_score": 0.3139,
+    "log_loss": 0.8606,
+    "ece": 0.2859,
+    "mean_stated": 0.355,
+    "observed_rate_pct": 41.14,
     "source": "decision_confidence",
     "note": "Confidence is an integer percentage; it is only meaningful if observed rates track it."
   },
@@ -153,5 +153,5 @@
   "schema_version": 3,
   "phase": 7,
   "evaluation_mode": "walkforward_backtest",
-  "walkforward_batch_id": "walkforward-199196ad52a5"
+  "walkforward_batch_id": "walkforward-1afdb8e367c5"
 }

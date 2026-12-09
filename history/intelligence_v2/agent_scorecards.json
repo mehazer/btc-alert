@@ -1,5 +1,5 @@
 {
-  "evaluated_at": "2026-12-08T20:02:33.760546+00:00",
+  "evaluated_at": "2026-12-09T09:46:12.562308+00:00",
   "phase": 7,
   "schema_version": 2,
   "horizons": [
@@ -9,15 +9,15 @@
     12,
     24
   ],
-  "decisions_total": 485,
-  "settled_evaluation_rows": 2195,
+  "decisions_total": 490,
+  "settled_evaluation_rows": 2220,
   "agents": {
     "technical": {
       "agent": "technical",
-      "samples": 590,
-      "hits": 206,
+      "samples": 595,
+      "hits": 207,
       "primary_metric": "direction_accuracy_pct",
-      "primary_metric_pct": 34.92,
+      "primary_metric_pct": 34.79,
       "by_state": {
         "unknown": {
           "n": 10,
@@ -30,14 +30,14 @@
           "accuracy_pct": 87.93
         },
         "fresh-long-buildup": {
-          "n": 194,
-          "hits": 54,
-          "accuracy_pct": 27.84
+          "n": 197,
+          "hits": 55,
+          "accuracy_pct": 27.92
         },
         "short-covering": {
-          "n": 328,
+          "n": 330,
           "hits": 92,
-          "accuracy_pct": 28.05
+          "accuracy_pct": 27.88
         }
       },
       "notes": [
@@ -47,13 +47,13 @@
     },
     "risk": {
       "agent": "risk",
-      "samples": 751,
-      "hits": 545,
+      "samples": 766,
+      "hits": 552,
       "primary_metric": "warning_support_pct",
-      "primary_metric_pct": 72.57,
-      "low_risk_samples": 1423,
-      "false_calm_count": 931,
-      "false_calm_pct": 65.43,
+      "primary_metric_pct": 72.06,
+      "low_risk_samples": 1433,
+      "false_calm_count": 940,
+      "false_calm_pct": 65.6,
       "notes": [
         "Warning support: guarded/medium/high/veto with >=1% adverse excursion.",
         "False calm: low risk with later >=2% adverse excursion."
@@ -61,9 +61,9 @@
     },
     "challenge": {
       "agent": "challenge",
-      "samples": 2170,
+      "samples": 2195,
       "fail_samples": 0,
-      "warn_samples": 2170,
+      "warn_samples": 2195,
       "pass_samples": 0,
       "hits": 0,
       "primary_metric": "fail_useful_pct",
