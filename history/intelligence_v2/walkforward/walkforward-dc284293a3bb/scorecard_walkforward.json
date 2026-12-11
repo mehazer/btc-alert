@@ -1,0 +1,157 @@
+{
+  "agent": "ledger-evaluator",
+  "evaluated_at": "2026-12-11T09:59:52.181407+00:00",
+  "horizons": [
+    1,
+    3,
+    6,
+    12,
+    24
+  ],
+  "decisions_total": 465,
+  "records_total": 2325,
+  "settled_records": 2187,
+  "pending_records": 138,
+  "directional_records": 382,
+  "directional_hits": 155,
+  "direction_accuracy_pct": 40.58,
+  "legacy_direction_accuracy_pct": 40.58,
+  "legacy_directional_records": 382,
+  "balanced_accuracy_pct": 49.19,
+  "base_rate_up_pct": 22.25,
+  "neutral_rate_pct": 34.7,
+  "guarded_records": 1086,
+  "supported_risk_warnings": 722,
+  "risk_warning_support_pct": 66.48,
+  "by_decision": {
+    "PAPER_PLAN": {
+      "records": 825,
+      "settled": 825,
+      "pending": 0
+    },
+    "ALERT": {
+      "records": 1500,
+      "settled": 1362,
+      "pending": 138
+    }
+  },
+  "by_horizon": {
+    "1": {
+      "settled": 462,
+      "directional": 64,
+      "hits": 33,
+      "accuracy_pct": 51.56
+    },
+    "3": {
+      "settled": 456,
+      "directional": 67,
+      "hits": 24,
+      "accuracy_pct": 35.82
+    },
+    "6": {
+      "settled": 447,
+      "directional": 80,
+      "hits": 39,
+      "accuracy_pct": 48.75
+    },
+    "12": {
+      "settled": 429,
+      "directional": 83,
+      "hits": 29,
+      "accuracy_pct": 34.94
+    },
+    "24": {
+      "settled": 393,
+      "directional": 88,
+      "hits": 30,
+      "accuracy_pct": 34.09
+    }
+  },
+  "measurement": {
+    "labeling": {
+      "scheme": "volatility_scaled_neutral_band",
+      "band_k": 0.5,
+      "bands_observed": {
+        "count": 2187,
+        "median_pct": 2.1035
+      },
+      "basis": "stdev of trailing 20 close-to-close returns, scaled by sqrt(horizon_bars)",
+      "atr_note": "History rows carry no high/low, so ATR cannot be computed; close-to-close sigma is used instead."
+    },
+    "sample_window": {
+      "first_decision_at": "2026-09-15T00:00:00.000020+00:00",
+      "last_decision_at": "2026-12-11T07:59:59.999174+00:00"
+    },
+    "symbols": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "asset_count": 3,
+    "horizons": [
+      1,
+      3,
+      6,
+      12,
+      24
+    ],
+    "records": 2325,
+    "settled": 2187,
+    "directional": 382,
+    "neutral_outcomes": 811,
+    "unscored_outcomes": 0,
+    "directional_coverage_pct": 17.47,
+    "regime": {},
+    "effective_sample_note": "Rows are not independent trials: horizons overlap in time, several decisions share a run, and all rows fall inside one regime. Treat n as an upper bound on independent evidence.",
+    "decisions": 465
+  },
+  "baselines": {},
+  "reliability": {
+    "n": 382,
+    "buckets": [
+      {
+        "bucket_low": 0.0,
+        "bucket_high": 0.2,
+        "n": 107,
+        "mean_stated": 0.17,
+        "observed_rate_pct": 75.7,
+        "gap_pct": 58.7
+      },
+      {
+        "bucket_low": 0.2,
+        "bucket_high": 0.4,
+        "n": 70,
+        "mean_stated": 0.38,
+        "observed_rate_pct": 31.43,
+        "gap_pct": -6.57
+      },
+      {
+        "bucket_low": 0.4,
+        "bucket_high": 0.6,
+        "n": 205,
+        "mean_stated": 0.45,
+        "observed_rate_pct": 25.37,
+        "gap_pct": -19.63
+      }
+    ],
+    "brier_score": 0.3106,
+    "log_loss": 0.8523,
+    "ece": 0.2818,
+    "mean_stated": 0.359,
+    "observed_rate_pct": 40.58,
+    "source": "decision_confidence",
+    "note": "Confidence is an integer percentage; it is only meaningful if observed rates track it."
+  },
+  "limitations": [
+    "Persistent scorecard aggregates all settled v2 evaluations; pending horizons are excluded.",
+    "Does not modify production alerts, Telegram, or legacy history writers.",
+    "Direction accuracy is descriptive, not causal proof.",
+    "Accuracy without a baseline cannot separate skill from drift; read baselines before direction_accuracy_pct.",
+    "Banded labels exclude moves inside the noise floor, so accuracy is a conditional rate, not full coverage.",
+    "Phase 7 horizons include 12 and 24 bars for longer replay."
+  ],
+  "schema_version": 3,
+  "phase": 7,
+  "evaluation_mode": "walkforward_backtest",
+  "walkforward_batch_id": "walkforward-dc284293a3bb"
+}
