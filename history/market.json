@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-18T03:59:19.144584+00:00",
-  "fear_greed_value": 8,
+  "updated_at": "2026-12-18T10:27:41.533757+00:00",
+  "fear_greed_value": 10,
   "fear_greed_label": "Extreme Fear",
-  "funding_rate": 2.70053224769e-05,
-  "rsi": 45.5445823593346,
-  "oi_change_pct": 1.499341,
-  "price_change_pct": -2.280907,
-  "price": 44843.37,
-  "btc_observed_at": "2026-12-17T23:59:59.999000+00:00",
-  "news_sentiment": -3.6,
+  "funding_rate": 3.05728792562e-05,
+  "rsi": 45.67994043593902,
+  "oi_change_pct": 0.90471,
+  "price_change_pct": 0.196566,
+  "price": 44831.15,
+  "btc_observed_at": "2026-12-18T07:59:59.999000+00:00",
+  "news_sentiment": -0.4,
   "news_label": "Neutral",
-  "news_macro_score": -3.9,
-  "social_sentiment": -12.6,
+  "news_macro_score": -5.4,
+  "social_sentiment": 13.5,
   "social_status": "ok",
   "social_source": "StockTwits",
   "market_agent": {
@@ -20,7 +20,7 @@
     "intensity": 8,
     "confidence": 93,
     "reasons": [
-      "Fear & Greed extreme fear (8)"
+      "Fear & Greed extreme fear (10)"
     ],
     "bullish_points": 0.0,
     "bearish_points": 8.0,
@@ -33,14 +33,14 @@
       "news": 0.4,
       "social": 0.4
     },
-    "evaluated_at": "2026-12-18T03:59:19.144572+00:00"
+    "evaluated_at": "2026-12-18T10:27:41.533743+00:00"
   },
   "method": "BTC history + F&G + news_sentiment + StockTwits → calibrated market_agent",
   "limitations": [],
   "calibration": {
     "metrics": {
-      "samples": 61,
-      "direction_accuracy": 9.8,
+      "samples": 62,
+      "direction_accuracy": 9.7,
       "hits": 6,
       "trusted": true,
       "pending": 3,
@@ -63,21 +63,21 @@
         "advice": "upweight"
       },
       "weakening-participation": {
-        "multiplier": 1.23,
-        "samples": 60,
-        "accuracy_pct": 88.33,
+        "multiplier": 1.231,
+        "samples": 61,
+        "accuracy_pct": 88.52,
         "advice": "upweight"
       },
       "fresh-long-buildup": {
-        "multiplier": 0.866,
-        "samples": 235,
-        "accuracy_pct": 27.66,
+        "multiplier": 0.865,
+        "samples": 236,
+        "accuracy_pct": 27.54,
         "advice": "downweight"
       },
       "short-covering": {
         "multiplier": 0.857,
-        "samples": 375,
-        "accuracy_pct": 26.13,
+        "samples": 379,
+        "accuracy_pct": 26.12,
         "advice": "downweight"
       }
     },
@@ -88,6 +88,6 @@
     "notes": [
       "Technical states underperforming: fresh-long-buildup, short-covering."
     ],
-    "updated_at": "2026-12-18T03:59:19.146809+00:00"
+    "updated_at": "2026-12-18T10:27:41.537971+00:00"
   }
 }
