@@ -1,6 +1,6 @@
 {
   "agent": "promotion-gate",
-  "run_id": "shadow-20261219T035533Z-0079f8d2",
+  "run_id": "shadow-20261219T095257Z-a3e72dad",
   "status": "not_ready",
   "ready_for_review": false,
   "auto_promote": false,
@@ -8,27 +8,27 @@
     {
       "name": "min_settled_records",
       "passed": true,
-      "detail": "settled=2695, need>=30"
+      "detail": "settled=2720, need>=30"
     },
     {
       "name": "direction_accuracy",
       "passed": false,
-      "detail": "accuracy=30.75, need>=55.0"
+      "detail": "accuracy=31.6, need>=55.0"
     },
     {
       "name": "technical_samples",
       "passed": true,
-      "detail": "technical_samples=697, need>=15"
+      "detail": "technical_samples=705, need>=15"
     },
     {
       "name": "risk_samples",
       "passed": true,
-      "detail": "risk_samples=1011, need>=10"
+      "detail": "risk_samples=1022, need>=10"
     },
     {
       "name": "false_calm_ceiling",
       "passed": false,
-      "detail": "false_calm_pct=65.54, max=35.0"
+      "detail": "false_calm_pct=65.47, max=35.0"
     },
     {
       "name": "human_approval_required",
@@ -42,20 +42,20 @@
     }
   ],
   "blockers": [
-    "direction_accuracy: accuracy=30.75, need>=55.0",
-    "false_calm_ceiling: false_calm_pct=65.54, max=35.0",
+    "direction_accuracy: accuracy=31.6, need>=55.0",
+    "false_calm_ceiling: false_calm_pct=65.47, max=35.0",
     "human_approval_required: Promotion requires explicit human PR approval."
   ],
   "metrics": {
-    "settled_records": 2695,
-    "direction_accuracy_pct": 30.75,
-    "technical_samples": 697,
-    "risk_samples": 1011,
-    "false_calm_pct": 65.54,
+    "settled_records": 2720,
+    "direction_accuracy_pct": 31.6,
+    "technical_samples": 705,
+    "risk_samples": 1022,
+    "false_calm_pct": 65.47,
     "challenge_fail_useful_pct": null,
-    "total_runs": 117,
-    "total_decisions": 585
+    "total_runs": 118,
+    "total_decisions": 590
   },
-  "evaluated_at": "2026-12-19T03:55:38.483797+00:00",
+  "evaluated_at": "2026-12-19T09:53:03.176052+00:00",
   "model_version": "promotion-criteria-v0.1"
 }
