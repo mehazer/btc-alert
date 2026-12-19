@@ -1,6 +1,6 @@
 {
   "agent": "ledger-evaluator",
-  "evaluated_at": "2026-12-19T09:53:03.162942+00:00",
+  "evaluated_at": "2026-12-19T16:33:17.242642+00:00",
   "horizons": [
     1,
     3,
@@ -8,21 +8,21 @@
     12,
     24
   ],
-  "decisions_total": 590,
-  "records_total": 2720,
-  "settled_records": 2720,
+  "decisions_total": 595,
+  "records_total": 2745,
+  "settled_records": 2745,
   "pending_records": 230,
-  "directional_records": 538,
-  "directional_hits": 170,
-  "direction_accuracy_pct": 31.6,
-  "legacy_direction_accuracy_pct": 34.04,
-  "legacy_directional_records": 705,
+  "directional_records": 541,
+  "directional_hits": 172,
+  "direction_accuracy_pct": 31.79,
+  "legacy_direction_accuracy_pct": 34.18,
+  "legacy_directional_records": 708,
   "balanced_accuracy_pct": 55.28,
-  "base_rate_up_pct": 21.93,
-  "neutral_rate_pct": 34.87,
-  "guarded_records": 991,
-  "supported_risk_warnings": 717,
-  "risk_warning_support_pct": 72.35,
+  "base_rate_up_pct": 22.18,
+  "neutral_rate_pct": 35.44,
+  "guarded_records": 1003,
+  "supported_risk_warnings": 721,
+  "risk_warning_support_pct": 71.88,
   "by_decision": {
     "OBSERVE": {
       "records": 200,
@@ -35,38 +35,38 @@
       "pending": 0
     },
     "ALERT": {
-      "records": 2465,
-      "settled": 2465,
+      "records": 2490,
+      "settled": 2490,
       "pending": 0
     }
   },
   "by_horizon": {
     "1": {
-      "settled": 585,
-      "directional": 108,
+      "settled": 590,
+      "directional": 109,
       "hits": 56,
-      "accuracy_pct": 51.85
+      "accuracy_pct": 51.38
     },
     "3": {
-      "settled": 575,
-      "directional": 104,
-      "hits": 39,
-      "accuracy_pct": 37.5
+      "settled": 580,
+      "directional": 106,
+      "hits": 41,
+      "accuracy_pct": 38.68
     },
     "6": {
-      "settled": 560,
+      "settled": 565,
       "directional": 112,
       "hits": 37,
       "accuracy_pct": 33.04
     },
     "12": {
-      "settled": 530,
+      "settled": 535,
       "directional": 108,
       "hits": 21,
       "accuracy_pct": 19.44
     },
     "24": {
-      "settled": 470,
+      "settled": 475,
       "directional": 106,
       "hits": 17,
       "accuracy_pct": 16.04
@@ -77,15 +77,15 @@
       "scheme": "volatility_scaled_neutral_band",
       "band_k": 0.5,
       "bands_observed": {
-        "count": 2720,
-        "median_pct": 2.6837
+        "count": 2745,
+        "median_pct": 2.6903
       },
       "basis": "stdev of trailing 20 close-to-close returns, scaled by sqrt(horizon_bars)",
       "atr_note": "History rows carry no high/low, so ATR cannot be computed; close-to-close sigma is used instead."
     },
     "sample_window": {
       "first_decision_at": "2026-11-07T10:22:56.373165+00:00",
-      "last_decision_at": "2026-12-19T03:55:37.061513+00:00"
+      "last_decision_at": "2026-12-19T09:53:01.198859+00:00"
     },
     "symbols": [
       "BTCUSDT",
@@ -102,131 +102,131 @@
       12,
       24
     ],
-    "records": 2720,
-    "settled": 2720,
-    "directional": 705,
-    "neutral_outcomes": 906,
+    "records": 2745,
+    "settled": 2745,
+    "directional": 708,
+    "neutral_outcomes": 918,
     "unscored_outcomes": 0,
-    "directional_coverage_pct": 25.92,
+    "directional_coverage_pct": 25.79,
     "regime": {
       "BTCUSDT": {
-        "window_return_pct": -39.76,
-        "drift_z": -1.731,
-        "sigma_pct": 2.3688,
+        "window_return_pct": -37.78,
+        "drift_z": -1.623,
+        "sigma_pct": 2.3879,
         "label": "trend_down"
       },
       "ETHUSDT": {
-        "window_return_pct": -32.26,
-        "drift_z": -1.355,
-        "sigma_pct": 2.4554,
+        "window_return_pct": -29.58,
+        "drift_z": -1.222,
+        "sigma_pct": 2.4824,
         "label": "trend_down"
       },
       "SOLUSDT": {
-        "window_return_pct": -35.36,
-        "drift_z": -1.374,
-        "sigma_pct": 2.6552,
+        "window_return_pct": -32.62,
+        "drift_z": -1.247,
+        "sigma_pct": 2.6838,
         "label": "trend_down"
       },
       "ZAMAUSDT": {
-        "window_return_pct": -48.52,
-        "drift_z": -1.516,
-        "sigma_pct": 3.3018,
+        "window_return_pct": -48.04,
+        "drift_z": -1.499,
+        "sigma_pct": 3.2885,
         "label": "trend_down"
       },
       "ZECUSDT": {
-        "window_return_pct": -46.56,
-        "drift_z": -0.97,
-        "sigma_pct": 4.9489,
+        "window_return_pct": -45.91,
+        "drift_z": -0.956,
+        "sigma_pct": 4.926,
         "label": "trend_down"
       }
     },
     "effective_sample_note": "Rows are not independent trials: horizons overlap in time, several decisions share a run, and all rows fall inside one regime. Treat n as an upper bound on independent evidence.",
-    "decisions": 590
+    "decisions": 595
   },
   "baselines": {
-    "n": 826,
+    "n": 838,
     "model": {
-      "n": 826,
-      "directional": 538,
-      "hits": 170,
-      "accuracy_pct": 31.6,
-      "neutral": 288,
-      "neutral_rate_pct": 34.87,
-      "coverage_pct": 65.13,
-      "base_rate_up_pct": 21.93,
-      "recall_up_pct": 97.46,
-      "recall_down_pct": 13.1,
+      "n": 838,
+      "directional": 541,
+      "hits": 172,
+      "accuracy_pct": 31.79,
+      "neutral": 297,
+      "neutral_rate_pct": 35.44,
+      "coverage_pct": 64.56,
+      "base_rate_up_pct": 22.18,
+      "recall_up_pct": 97.5,
+      "recall_down_pct": 13.06,
       "balanced_accuracy_pct": 55.28,
       "name": "model"
     },
     "baselines": [
       {
-        "n": 826,
-        "directional": 538,
-        "hits": 118,
-        "accuracy_pct": 21.93,
-        "neutral": 288,
-        "neutral_rate_pct": 34.87,
-        "coverage_pct": 65.13,
-        "base_rate_up_pct": 21.93,
+        "n": 838,
+        "directional": 541,
+        "hits": 120,
+        "accuracy_pct": 22.18,
+        "neutral": 297,
+        "neutral_rate_pct": 35.44,
+        "coverage_pct": 64.56,
+        "base_rate_up_pct": 22.18,
         "recall_up_pct": 100.0,
         "recall_down_pct": 0.0,
         "balanced_accuracy_pct": 50.0,
         "name": "always_up",
-        "skill_vs_model_pct": -14.14
+        "skill_vs_model_pct": -14.09
       },
       {
-        "n": 826,
-        "directional": 538,
-        "hits": 420,
-        "accuracy_pct": 78.07,
-        "neutral": 288,
-        "neutral_rate_pct": 34.87,
-        "coverage_pct": 65.13,
-        "base_rate_up_pct": 21.93,
+        "n": 838,
+        "directional": 541,
+        "hits": 421,
+        "accuracy_pct": 77.82,
+        "neutral": 297,
+        "neutral_rate_pct": 35.44,
+        "coverage_pct": 64.56,
+        "base_rate_up_pct": 22.18,
         "recall_up_pct": 0.0,
         "recall_down_pct": 100.0,
         "balanced_accuracy_pct": 50.0,
         "name": "always_down",
-        "skill_vs_model_pct": 67.94
+        "skill_vs_model_pct": 67.48
       },
       {
-        "n": 826,
-        "directional": 538,
-        "hits": 123,
-        "accuracy_pct": 22.86,
-        "neutral": 288,
-        "neutral_rate_pct": 34.87,
-        "coverage_pct": 65.13,
-        "base_rate_up_pct": 21.93,
-        "recall_up_pct": 97.46,
+        "n": 838,
+        "directional": 541,
+        "hits": 125,
+        "accuracy_pct": 23.11,
+        "neutral": 297,
+        "neutral_rate_pct": 35.44,
+        "coverage_pct": 64.56,
+        "base_rate_up_pct": 22.18,
+        "recall_up_pct": 97.5,
         "recall_down_pct": 1.9,
-        "balanced_accuracy_pct": 49.68,
+        "balanced_accuracy_pct": 49.7,
         "name": "persistence",
-        "skill_vs_model_pct": -12.78
+        "skill_vs_model_pct": -12.73
       },
       {
-        "n": 786,
-        "directional": 502,
-        "hits": 306,
-        "accuracy_pct": 60.96,
-        "neutral": 284,
-        "neutral_rate_pct": 36.13,
-        "coverage_pct": 63.87,
-        "base_rate_up_pct": 23.51,
-        "recall_up_pct": 10.17,
-        "recall_down_pct": 76.56,
-        "balanced_accuracy_pct": 43.37,
+        "n": 798,
+        "directional": 505,
+        "hits": 307,
+        "accuracy_pct": 60.79,
+        "neutral": 293,
+        "neutral_rate_pct": 36.72,
+        "coverage_pct": 63.28,
+        "base_rate_up_pct": 23.76,
+        "recall_up_pct": 10.0,
+        "recall_down_pct": 76.62,
+        "balanced_accuracy_pct": 43.31,
         "name": "ema_slope",
-        "skill_vs_model_pct": 42.92
+        "skill_vs_model_pct": 42.52
       }
     ],
     "best_baseline": "always_down",
-    "model_skill_vs_best_baseline_pct": -211.9,
+    "model_skill_vs_best_baseline_pct": -207.53,
     "note": "Baselines are scored on exactly the rows the model called, against the same banded labels."
   },
   "reliability": {
-    "n": 538,
+    "n": 541,
     "buckets": [
       {
         "bucket_low": 0.2,
@@ -239,17 +239,17 @@
       {
         "bucket_low": 0.4,
         "bucket_high": 0.6,
-        "n": 461,
+        "n": 464,
         "mean_stated": 0.458,
-        "observed_rate_pct": 26.46,
-        "gap_pct": -19.31
+        "observed_rate_pct": 26.72,
+        "gap_pct": -19.04
       }
     ],
-    "brier_score": 0.2528,
-    "log_loss": 0.7025,
-    "ece": 0.2098,
+    "brier_score": 0.2529,
+    "log_loss": 0.7026,
+    "ece": 0.2075,
     "mean_stated": 0.437,
-    "observed_rate_pct": 31.6,
+    "observed_rate_pct": 31.79,
     "source": "decision_confidence",
     "note": "Confidence is an integer percentage; it is only meaningful if observed rates track it."
   },
