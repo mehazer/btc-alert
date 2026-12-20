@@ -1,0 +1,186 @@
+{
+  "walkforward_batch_id": "walkforward-8ed9f083cd17",
+  "evaluation_mode": "walkforward_backtest",
+  "lookahead_safe": true,
+  "started_at": "2026-12-20T16:52:12.256917+00:00",
+  "completed_at": "2026-12-20T16:52:12.256919+00:00",
+  "symbols": [
+    "BTCUSDT",
+    "ETHUSDT",
+    "SOLUSDT"
+  ],
+  "timeframe": "4h",
+  "history_lengths": {
+    "BTCUSDT": 197,
+    "ETHUSDT": 197,
+    "SOLUSDT": 197
+  },
+  "common_bars": 197,
+  "warmup_bars": 20,
+  "eligible_timestamps": 177,
+  "decision_count": 531,
+  "evaluation_count": 2655,
+  "coverage": {
+    "settled": 2517,
+    "pending": 138,
+    "insufficient_data": 0
+  },
+  "leakage_checks": {
+    "violations": [],
+    "violation_count": 0,
+    "source_order_normalized": true,
+    "future_rows_used_for_decisions": false
+  },
+  "determinism_hash": "80c81256bbb3218c4e4b9de40af2b65e0019d8780dd0444df6a79bf75da41642",
+  "scorecard": {
+    "settled_records": 2517,
+    "pending_records": 138,
+    "directional_records": 447,
+    "directional_hits": 186,
+    "direction_accuracy_pct": 41.61,
+    "by_horizon": {
+      "1": {
+        "settled": 528,
+        "directional": 76,
+        "hits": 40,
+        "accuracy_pct": 52.63
+      },
+      "3": {
+        "settled": 522,
+        "directional": 79,
+        "hits": 29,
+        "accuracy_pct": 36.71
+      },
+      "6": {
+        "settled": 513,
+        "directional": 95,
+        "hits": 47,
+        "accuracy_pct": 49.47
+      },
+      "12": {
+        "settled": 495,
+        "directional": 100,
+        "hits": 37,
+        "accuracy_pct": 37.0
+      },
+      "24": {
+        "settled": 459,
+        "directional": 97,
+        "hits": 33,
+        "accuracy_pct": 34.02
+      }
+    },
+    "by_decision": {
+      "PAPER_PLAN": {
+        "records": 825,
+        "settled": 825,
+        "pending": 0
+      },
+      "ALERT": {
+        "records": 1830,
+        "settled": 1692,
+        "pending": 138
+      }
+    }
+  },
+  "limitations": [
+    "ZECUSDT and ZAMAUSDT are intentionally excluded because their history is too short.",
+    "Legacy date-only rows are assigned monotonic synthetic timestamps preserving source order.",
+    "Legacy mechanism comparison is only used when a mechanism record exists at or before the replay timestamp.",
+    "Historical replay is diagnostic and excluded from live promotion calibration.",
+    "This replays deterministic v2 agents; it does not recreate unavailable historical news or venue snapshots.",
+    "Forecast walk-forward uses the same point-in-time prefixes as decisions.",
+    "Forecast self-learning remains disabled until calibration is stable."
+  ],
+  "forecast": {
+    "forecasts_total": 531,
+    "active_forecasts": 55,
+    "abstain_count": 476,
+    "abstain_rate_pct": 89.64,
+    "directional_settled": 130,
+    "directional_hits": 84,
+    "direction_accuracy_pct": 64.62,
+    "by_horizon": {
+      "1": {
+        "directional": 30,
+        "hits": 19,
+        "accuracy_pct": 63.33,
+        "pending": 3,
+        "outcomes_including_abstentions": 528,
+        "fired_coverage_pct": 10.42,
+        "gross_policy_return_mean_pct": 0.087206,
+        "cost_adjusted_return": null
+      },
+      "3": {
+        "directional": 31,
+        "hits": 17,
+        "accuracy_pct": 54.84,
+        "pending": 9,
+        "outcomes_including_abstentions": 522,
+        "fired_coverage_pct": 10.54,
+        "gross_policy_return_mean_pct": 0.152887,
+        "cost_adjusted_return": null
+      },
+      "6": {
+        "directional": 33,
+        "hits": 22,
+        "accuracy_pct": 66.67,
+        "pending": 18,
+        "outcomes_including_abstentions": 513,
+        "fired_coverage_pct": 10.14,
+        "gross_policy_return_mean_pct": 0.215321,
+        "cost_adjusted_return": null
+      },
+      "12": {
+        "directional": 36,
+        "hits": 26,
+        "accuracy_pct": 72.22,
+        "pending": 36,
+        "outcomes_including_abstentions": 495,
+        "fired_coverage_pct": 10.3,
+        "gross_policy_return_mean_pct": 0.233288,
+        "cost_adjusted_return": null
+      }
+    },
+    "by_probability_band": {
+      "low": {
+        "directional": 21,
+        "hits": 15,
+        "accuracy_pct": 71.43
+      },
+      "medium": {
+        "directional": 40,
+        "hits": 34,
+        "accuracy_pct": 85.0
+      },
+      "high": {
+        "directional": 69,
+        "hits": 35,
+        "accuracy_pct": 50.72
+      }
+    },
+    "calibration": [
+      {
+        "probability_band": "high",
+        "implied_mid": 0.7,
+        "empirical_hit_rate": 0.5072,
+        "n": 69,
+        "note": "Needs larger n before adjusting bands."
+      },
+      {
+        "probability_band": "low",
+        "implied_mid": 0.55,
+        "empirical_hit_rate": 0.7143,
+        "n": 21,
+        "note": "Needs larger n before adjusting bands."
+      },
+      {
+        "probability_band": "medium",
+        "implied_mid": 0.62,
+        "empirical_hit_rate": 0.85,
+        "n": 40,
+        "note": "Needs larger n before adjusting bands."
+      }
+    ]
+  }
+}
