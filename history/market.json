@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-22T11:00:14.591114+00:00",
+  "updated_at": "2026-12-22T18:47:12.964639+00:00",
   "fear_greed_value": 12,
   "fear_greed_label": "Extreme Fear",
-  "funding_rate": 4.55618296728e-05,
-  "rsi": 42.80900489955775,
-  "oi_change_pct": 0.479805,
-  "price_change_pct": -1.959098,
-  "price": 44956.43,
-  "btc_observed_at": "2026-12-22T07:59:59.999000+00:00",
-  "news_sentiment": 3.3,
+  "funding_rate": 5.94734145993e-05,
+  "rsi": 48.116480789423306,
+  "oi_change_pct": -0.704465,
+  "price_change_pct": 0.628767,
+  "price": 45562.22,
+  "btc_observed_at": "2026-12-22T15:59:59.999000+00:00",
+  "news_sentiment": 2.9,
   "news_label": "Neutral",
-  "news_macro_score": 0.3,
-  "social_sentiment": 12.0,
+  "news_macro_score": 1.5,
+  "social_sentiment": 9.3,
   "social_status": "ok",
   "social_source": "StockTwits",
   "market_agent": {
@@ -33,14 +33,14 @@
       "news": 0.4,
       "social": 0.4
     },
-    "evaluated_at": "2026-12-22T11:00:14.591106+00:00"
+    "evaluated_at": "2026-12-22T18:47:12.964631+00:00"
   },
   "method": "BTC history + F&G + news_sentiment + StockTwits → calibrated market_agent",
   "limitations": [],
   "calibration": {
     "metrics": {
-      "samples": 76,
-      "direction_accuracy": 7.9,
+      "samples": 77,
+      "direction_accuracy": 7.8,
       "hits": 6,
       "trusted": true,
       "pending": 3,
@@ -69,15 +69,15 @@
         "advice": "upweight"
       },
       "fresh-long-buildup": {
-        "multiplier": 0.884,
-        "samples": 258,
-        "accuracy_pct": 30.62,
+        "multiplier": 0.882,
+        "samples": 260,
+        "accuracy_pct": 30.38,
         "advice": "downweight"
       },
       "short-covering": {
-        "multiplier": 0.866,
-        "samples": 412,
-        "accuracy_pct": 27.67,
+        "multiplier": 0.865,
+        "samples": 415,
+        "accuracy_pct": 27.47,
         "advice": "downweight"
       }
     },
@@ -88,6 +88,6 @@
     "notes": [
       "Technical states underperforming: fresh-long-buildup, short-covering."
     ],
-    "updated_at": "2026-12-22T11:00:14.593263+00:00"
+    "updated_at": "2026-12-22T18:47:12.966623+00:00"
   }
 }
