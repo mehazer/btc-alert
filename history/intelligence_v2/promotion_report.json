@@ -1,6 +1,6 @@
 {
   "agent": "promotion-gate",
-  "run_id": "shadow-20261222T184714Z-3b86d070",
+  "run_id": "shadow-20261223T001051Z-d0339f33",
   "status": "not_ready",
   "ready_for_review": false,
   "auto_promote": false,
@@ -8,22 +8,22 @@
     {
       "name": "min_settled_records",
       "passed": true,
-      "detail": "settled=2995, need>=30"
+      "detail": "settled=3020, need>=30"
     },
     {
       "name": "direction_accuracy",
       "passed": false,
-      "detail": "accuracy=32.2, need>=55.0"
+      "detail": "accuracy=33.0, need>=55.0"
     },
     {
       "name": "technical_samples",
       "passed": true,
-      "detail": "technical_samples=754, need>=15"
+      "detail": "technical_samples=764, need>=15"
     },
     {
       "name": "risk_samples",
       "passed": true,
-      "detail": "risk_samples=1130, need>=10"
+      "detail": "risk_samples=1138, need>=10"
     },
     {
       "name": "false_calm_ceiling",
@@ -42,20 +42,20 @@
     }
   ],
   "blockers": [
-    "direction_accuracy: accuracy=32.2, need>=55.0",
+    "direction_accuracy: accuracy=33.0, need>=55.0",
     "false_calm_ceiling: false_calm_pct=64.21, max=35.0",
     "human_approval_required: Promotion requires explicit human PR approval."
   ],
   "metrics": {
-    "settled_records": 2995,
-    "direction_accuracy_pct": 32.2,
-    "technical_samples": 754,
-    "risk_samples": 1130,
+    "settled_records": 3020,
+    "direction_accuracy_pct": 33.0,
+    "technical_samples": 764,
+    "risk_samples": 1138,
     "false_calm_pct": 64.21,
     "challenge_fail_useful_pct": null,
-    "total_runs": 129,
-    "total_decisions": 645
+    "total_runs": 130,
+    "total_decisions": 650
   },
-  "evaluated_at": "2026-12-22T18:47:19.393457+00:00",
+  "evaluated_at": "2026-12-23T00:10:56.194789+00:00",
   "model_version": "promotion-criteria-v0.1"
 }
