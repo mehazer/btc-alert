@@ -1,32 +1,29 @@
 {
-  "updated_at": "2026-12-24T15:26:44.320298+00:00",
+  "updated_at": "2026-12-24T21:01:20.576225+00:00",
   "fear_greed_value": 13,
   "fear_greed_label": "Extreme Fear",
-  "funding_rate": 0.0001,
-  "rsi": 63.4191007064757,
-  "oi_change_pct": 3.846709,
-  "price_change_pct": 1.040932,
-  "price": 48318.37,
-  "btc_observed_at": "2026-12-24T11:59:59.999000+00:00",
-  "news_sentiment": 18.7,
-  "news_label": "Slightly Bullish",
-  "news_macro_score": 4.4,
-  "social_sentiment": 94.9,
+  "funding_rate": -2.44055482729e-05,
+  "rsi": 59.87624046469689,
+  "oi_change_pct": -1.370316,
+  "price_change_pct": -2.040091,
+  "price": 48363.15,
+  "btc_observed_at": "2026-12-24T19:59:59.999000+00:00",
+  "news_sentiment": 11.8,
+  "news_label": "Neutral",
+  "news_macro_score": 3.5,
+  "social_sentiment": 48.6,
   "social_status": "ok",
   "social_source": "StockTwits",
   "market_agent": {
     "state": "NEUTRAL",
-    "bias_score": 10,
-    "intensity": 15,
+    "bias_score": -5,
+    "intensity": 8,
     "confidence": 93,
     "reasons": [
-      "RSI strong (63.4) -> bullish bias",
       "Fear & Greed extreme fear (13)",
-      "Funding rate positive (+0.0100%)",
-      "Haber sentimenti hafif pozitif (+19)",
-      "Sosyal sentiment iyimser (+95)"
+      "Sosyal sentiment iyimser (+49)"
     ],
-    "bullish_points": 15.6,
+    "bullish_points": 4.0,
     "bearish_points": 8.0,
     "signal_weights_applied": {
       "rsi": 0.4,
@@ -37,14 +34,14 @@
       "news": 0.4,
       "social": 0.4
     },
-    "evaluated_at": "2026-12-24T15:26:44.320290+00:00"
+    "evaluated_at": "2026-12-24T21:01:20.576219+00:00"
   },
   "method": "BTC history + F&G + news_sentiment + StockTwits → calibrated market_agent",
   "limitations": [],
   "calibration": {
     "metrics": {
-      "samples": 83,
-      "direction_accuracy": 7.2,
+      "samples": 84,
+      "direction_accuracy": 7.1,
       "hits": 6,
       "trusted": true,
       "pending": 3,
@@ -67,21 +64,21 @@
         "advice": "upweight"
       },
       "weakening-participation": {
-        "multiplier": 1.218,
-        "samples": 66,
-        "accuracy_pct": 86.36,
+        "multiplier": 1.21,
+        "samples": 67,
+        "accuracy_pct": 85.07,
         "advice": "upweight"
       },
       "fresh-long-buildup": {
-        "multiplier": 0.886,
-        "samples": 265,
-        "accuracy_pct": 30.94,
+        "multiplier": 0.89,
+        "samples": 268,
+        "accuracy_pct": 31.72,
         "advice": "downweight"
       },
       "short-covering": {
-        "multiplier": 0.871,
-        "samples": 436,
-        "accuracy_pct": 28.44,
+        "multiplier": 0.875,
+        "samples": 441,
+        "accuracy_pct": 29.25,
         "advice": "downweight"
       }
     },
@@ -92,6 +89,6 @@
     "notes": [
       "Technical states underperforming: fresh-long-buildup, short-covering."
     ],
-    "updated_at": "2026-12-24T15:26:44.321531+00:00"
+    "updated_at": "2026-12-24T21:01:20.577642+00:00"
   }
 }
