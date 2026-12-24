@@ -1,5 +1,5 @@
 {
-  "evaluated_at": "2026-12-23T23:57:40.850284+00:00",
+  "evaluated_at": "2026-12-24T05:25:39.915979+00:00",
   "phase": 7,
   "schema_version": 2,
   "horizons": [
@@ -9,15 +9,15 @@
     12,
     24
   ],
-  "decisions_total": 665,
-  "settled_evaluation_rows": 3095,
+  "decisions_total": 670,
+  "settled_evaluation_rows": 3120,
   "agents": {
     "technical": {
       "agent": "technical",
-      "samples": 776,
-      "hits": 271,
+      "samples": 777,
+      "hits": 272,
       "primary_metric": "direction_accuracy_pct",
-      "primary_metric_pct": 34.92,
+      "primary_metric_pct": 35.01,
       "by_state": {
         "unknown": {
           "n": 10,
@@ -35,9 +35,9 @@
           "accuracy_pct": 30.94
         },
         "short-covering": {
-          "n": 435,
-          "hits": 123,
-          "accuracy_pct": 28.28
+          "n": 436,
+          "hits": 124,
+          "accuracy_pct": 28.44
         }
       },
       "notes": [
@@ -47,13 +47,13 @@
     },
     "risk": {
       "agent": "risk",
-      "samples": 1177,
-      "hits": 842,
+      "samples": 1188,
+      "hits": 845,
       "primary_metric": "warning_support_pct",
-      "primary_metric_pct": 71.54,
-      "low_risk_samples": 1897,
-      "false_calm_count": 1212,
-      "false_calm_pct": 63.89,
+      "primary_metric_pct": 71.13,
+      "low_risk_samples": 1911,
+      "false_calm_count": 1219,
+      "false_calm_pct": 63.79,
       "notes": [
         "Warning support: guarded/medium/high/veto with >=1% adverse excursion.",
         "False calm: low risk with later >=2% adverse excursion."
@@ -61,9 +61,9 @@
     },
     "challenge": {
       "agent": "challenge",
-      "samples": 3070,
+      "samples": 3095,
       "fail_samples": 0,
-      "warn_samples": 3070,
+      "warn_samples": 3095,
       "pass_samples": 0,
       "hits": 0,
       "primary_metric": "fail_useful_pct",
