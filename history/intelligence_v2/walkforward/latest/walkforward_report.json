@@ -1,9 +1,9 @@
 {
-  "walkforward_batch_id": "walkforward-0cf3cdd37910",
+  "walkforward_batch_id": "walkforward-c052f5791d08",
   "evaluation_mode": "walkforward_backtest",
   "lookahead_safe": true,
-  "started_at": "2026-12-24T21:01:38.483476+00:00",
-  "completed_at": "2026-12-24T21:01:38.483478+00:00",
+  "started_at": "2026-12-25T04:43:44.579847+00:00",
+  "completed_at": "2026-12-25T04:43:44.579849+00:00",
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -11,17 +11,17 @@
   ],
   "timeframe": "4h",
   "history_lengths": {
-    "BTCUSDT": 210,
-    "ETHUSDT": 210,
-    "SOLUSDT": 210
+    "BTCUSDT": 211,
+    "ETHUSDT": 211,
+    "SOLUSDT": 211
   },
-  "common_bars": 210,
+  "common_bars": 211,
   "warmup_bars": 20,
-  "eligible_timestamps": 190,
-  "decision_count": 570,
-  "evaluation_count": 2850,
+  "eligible_timestamps": 191,
+  "decision_count": 573,
+  "evaluation_count": 2865,
   "coverage": {
-    "settled": 2712,
+    "settled": 2727,
     "pending": 138,
     "insufficient_data": 0
   },
@@ -31,40 +31,40 @@
     "source_order_normalized": true,
     "future_rows_used_for_decisions": false
   },
-  "determinism_hash": "9a56c124ce069657f76203bec836e90dddfebbcfffe1dcced6b9179c080ebecf",
+  "determinism_hash": "e46fa8641cc2b3bd05223e118a362da0271b9a6710aa4b7898e54de4bc46956e",
   "scorecard": {
-    "settled_records": 2712,
+    "settled_records": 2727,
     "pending_records": 138,
-    "directional_records": 480,
-    "directional_hits": 200,
-    "direction_accuracy_pct": 41.67,
+    "directional_records": 481,
+    "directional_hits": 201,
+    "direction_accuracy_pct": 41.79,
     "by_horizon": {
       "1": {
-        "settled": 567,
+        "settled": 570,
         "directional": 89,
         "hits": 43,
         "accuracy_pct": 48.31
       },
       "3": {
-        "settled": 561,
-        "directional": 88,
-        "hits": 32,
-        "accuracy_pct": 36.36
+        "settled": 564,
+        "directional": 89,
+        "hits": 33,
+        "accuracy_pct": 37.08
       },
       "6": {
-        "settled": 552,
+        "settled": 555,
         "directional": 103,
         "hits": 52,
         "accuracy_pct": 50.49
       },
       "12": {
-        "settled": 534,
+        "settled": 537,
         "directional": 101,
         "hits": 38,
         "accuracy_pct": 37.62
       },
       "24": {
-        "settled": 498,
+        "settled": 501,
         "directional": 99,
         "hits": 35,
         "accuracy_pct": 35.35
@@ -77,8 +77,8 @@
         "pending": 0
       },
       "ALERT": {
-        "records": 2025,
-        "settled": 1887,
+        "records": 2040,
+        "settled": 1902,
         "pending": 138
       }
     }
@@ -93,32 +93,32 @@
     "Forecast self-learning remains disabled until calibration is stable."
   ],
   "forecast": {
-    "forecasts_total": 570,
-    "active_forecasts": 63,
-    "abstain_count": 507,
-    "abstain_rate_pct": 88.95,
-    "directional_settled": 138,
-    "directional_hits": 85,
-    "direction_accuracy_pct": 61.59,
+    "forecasts_total": 573,
+    "active_forecasts": 64,
+    "abstain_count": 509,
+    "abstain_rate_pct": 88.83,
+    "directional_settled": 140,
+    "directional_hits": 86,
+    "direction_accuracy_pct": 61.43,
     "by_horizon": {
       "1": {
         "directional": 34,
         "hits": 20,
         "accuracy_pct": 58.82,
         "pending": 3,
-        "outcomes_including_abstentions": 567,
-        "fired_coverage_pct": 11.11,
-        "gross_policy_return_mean_pct": 0.076289,
+        "outcomes_including_abstentions": 570,
+        "fired_coverage_pct": 11.05,
+        "gross_policy_return_mean_pct": 0.075888,
         "cost_adjusted_return": null
       },
       "3": {
-        "directional": 33,
-        "hits": 17,
-        "accuracy_pct": 51.52,
+        "directional": 34,
+        "hits": 18,
+        "accuracy_pct": 52.94,
         "pending": 9,
-        "outcomes_including_abstentions": 561,
-        "fired_coverage_pct": 10.52,
-        "gross_policy_return_mean_pct": 0.129606,
+        "outcomes_including_abstentions": 564,
+        "fired_coverage_pct": 10.64,
+        "gross_policy_return_mean_pct": 0.132984,
         "cost_adjusted_return": null
       },
       "6": {
@@ -126,19 +126,19 @@
         "hits": 22,
         "accuracy_pct": 62.86,
         "pending": 18,
-        "outcomes_including_abstentions": 552,
-        "fired_coverage_pct": 10.51,
-        "gross_policy_return_mean_pct": 0.177425,
+        "outcomes_including_abstentions": 555,
+        "fired_coverage_pct": 10.45,
+        "gross_policy_return_mean_pct": 0.176466,
         "cost_adjusted_return": null
       },
       "12": {
-        "directional": 36,
+        "directional": 37,
         "hits": 26,
-        "accuracy_pct": 72.22,
+        "accuracy_pct": 70.27,
         "pending": 36,
-        "outcomes_including_abstentions": 534,
-        "fired_coverage_pct": 10.3,
-        "gross_policy_return_mean_pct": 0.22499,
+        "outcomes_including_abstentions": 537,
+        "fired_coverage_pct": 10.43,
+        "gross_policy_return_mean_pct": 0.208241,
         "cost_adjusted_return": null
       }
     },
@@ -149,22 +149,22 @@
         "accuracy_pct": 71.43
       },
       "medium": {
-        "directional": 41,
-        "hits": 35,
-        "accuracy_pct": 85.37
+        "directional": 42,
+        "hits": 36,
+        "accuracy_pct": 85.71
       },
       "high": {
-        "directional": 76,
+        "directional": 77,
         "hits": 35,
-        "accuracy_pct": 46.05
+        "accuracy_pct": 45.45
       }
     },
     "calibration": [
       {
         "probability_band": "high",
         "implied_mid": 0.7,
-        "empirical_hit_rate": 0.46049999999999996,
-        "n": 76,
+        "empirical_hit_rate": 0.4545,
+        "n": 77,
         "note": "Needs larger n before adjusting bands."
       },
       {
@@ -177,8 +177,8 @@
       {
         "probability_band": "medium",
         "implied_mid": 0.62,
-        "empirical_hit_rate": 0.8537,
-        "n": 41,
+        "empirical_hit_rate": 0.8571,
+        "n": 42,
         "note": "Needs larger n before adjusting bands."
       }
     ]
