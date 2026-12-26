@@ -1,31 +1,28 @@
 {
-  "updated_at": "2026-12-25T21:07:36.662561+00:00",
+  "updated_at": "2026-12-26T04:40:19.169502+00:00",
   "fear_greed_value": 15,
   "fear_greed_label": "Extreme Fear",
-  "funding_rate": 2.39668912117e-05,
-  "rsi": 61.39595339595844,
-  "oi_change_pct": -0.50365,
-  "price_change_pct": -0.002022,
-  "price": 49462.01,
-  "btc_observed_at": "2026-12-25T19:59:59.999000+00:00",
-  "news_sentiment": 15.5,
-  "news_label": "Slightly Bullish",
-  "news_macro_score": -0.4,
-  "social_sentiment": 86.7,
+  "funding_rate": 4.6021929395e-06,
+  "rsi": 56.375768799311246,
+  "oi_change_pct": -1.171992,
+  "price_change_pct": -1.769287,
+  "price": 49024.12,
+  "btc_observed_at": "2026-12-26T03:59:59.999000+00:00",
+  "news_sentiment": 0.0,
+  "news_label": "Neutral",
+  "news_macro_score": -3.3,
+  "social_sentiment": 11.3,
   "social_status": "ok",
   "social_source": "StockTwits",
   "market_agent": {
     "state": "NEUTRAL",
-    "bias_score": 5,
-    "intensity": 11,
+    "bias_score": -11,
+    "intensity": 8,
     "confidence": 93,
     "reasons": [
-      "RSI strong (61.4) -> bullish bias",
-      "Fear & Greed extreme fear (15)",
-      "Haber sentimenti hafif pozitif (+16)",
-      "Sosyal sentiment iyimser (+87)"
+      "Fear & Greed extreme fear (15)"
     ],
-    "bullish_points": 11.6,
+    "bullish_points": 0.0,
     "bearish_points": 8.0,
     "signal_weights_applied": {
       "rsi": 0.4,
@@ -36,14 +33,14 @@
       "news": 0.4,
       "social": 0.4
     },
-    "evaluated_at": "2026-12-25T21:07:36.662551+00:00"
+    "evaluated_at": "2026-12-26T04:40:19.169489+00:00"
   },
   "method": "BTC history + F&G + news_sentiment + StockTwits → calibrated market_agent",
   "limitations": [],
   "calibration": {
     "metrics": {
-      "samples": 87,
-      "direction_accuracy": 6.9,
+      "samples": 88,
+      "direction_accuracy": 6.8,
       "hits": 6,
       "trusted": true,
       "pending": 3,
@@ -66,21 +63,21 @@
         "advice": "upweight"
       },
       "weakening-participation": {
-        "multiplier": 1.197,
-        "samples": 70,
-        "accuracy_pct": 82.86,
+        "multiplier": 1.19,
+        "samples": 71,
+        "accuracy_pct": 81.69,
         "advice": "upweight"
       },
       "fresh-long-buildup": {
-        "multiplier": 0.897,
-        "samples": 277,
-        "accuracy_pct": 32.85,
+        "multiplier": 0.896,
+        "samples": 281,
+        "accuracy_pct": 32.74,
         "advice": "downweight"
       },
       "short-covering": {
-        "multiplier": 0.879,
-        "samples": 445,
-        "accuracy_pct": 29.89,
+        "multiplier": 0.884,
+        "samples": 452,
+        "accuracy_pct": 30.75,
         "advice": "downweight"
       }
     },
@@ -91,6 +88,6 @@
     "notes": [
       "Technical states underperforming: fresh-long-buildup, short-covering."
     ],
-    "updated_at": "2026-12-25T21:07:36.664317+00:00"
+    "updated_at": "2026-12-26T04:40:19.170875+00:00"
   }
 }
