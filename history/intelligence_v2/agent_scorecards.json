@@ -1,5 +1,5 @@
 {
-  "evaluated_at": "2026-12-26T23:25:59.156486+00:00",
+  "evaluated_at": "2026-12-27T04:26:51.181673+00:00",
   "phase": 7,
   "schema_version": 2,
   "horizons": [
@@ -9,15 +9,15 @@
     12,
     24
   ],
-  "decisions_total": 715,
-  "settled_evaluation_rows": 3345,
+  "decisions_total": 720,
+  "settled_evaluation_rows": 3370,
   "agents": {
     "technical": {
       "agent": "technical",
-      "samples": 833,
-      "hits": 305,
+      "samples": 836,
+      "hits": 306,
       "primary_metric": "direction_accuracy_pct",
-      "primary_metric_pct": 36.61,
+      "primary_metric_pct": 36.6,
       "by_state": {
         "unknown": {
           "n": 10,
@@ -30,14 +30,14 @@
           "accuracy_pct": 80.56
         },
         "fresh-long-buildup": {
-          "n": 289,
+          "n": 290,
           "hits": 94,
-          "accuracy_pct": 32.53
+          "accuracy_pct": 32.41
         },
         "short-covering": {
-          "n": 462,
-          "hits": 144,
-          "accuracy_pct": 31.17
+          "n": 464,
+          "hits": 145,
+          "accuracy_pct": 31.25
         }
       },
       "notes": [
@@ -47,13 +47,13 @@
     },
     "risk": {
       "agent": "risk",
-      "samples": 1287,
-      "hits": 893,
+      "samples": 1291,
+      "hits": 895,
       "primary_metric": "warning_support_pct",
-      "primary_metric_pct": 69.39,
-      "low_risk_samples": 2037,
-      "false_calm_count": 1262,
-      "false_calm_pct": 61.95,
+      "primary_metric_pct": 69.33,
+      "low_risk_samples": 2058,
+      "false_calm_count": 1272,
+      "false_calm_pct": 61.81,
       "notes": [
         "Warning support: guarded/medium/high/veto with >=1% adverse excursion.",
         "False calm: low risk with later >=2% adverse excursion."
@@ -61,9 +61,9 @@
     },
     "challenge": {
       "agent": "challenge",
-      "samples": 3320,
+      "samples": 3345,
       "fail_samples": 0,
-      "warn_samples": 3320,
+      "warn_samples": 3345,
       "pass_samples": 0,
       "hits": 0,
       "primary_metric": "fail_useful_pct",
