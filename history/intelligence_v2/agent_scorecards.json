@@ -1,5 +1,5 @@
 {
-  "evaluated_at": "2026-12-27T20:22:32.493081+00:00",
+  "evaluated_at": "2026-12-28T04:52:36.554704+00:00",
   "phase": 7,
   "schema_version": 2,
   "horizons": [
@@ -9,15 +9,15 @@
     12,
     24
   ],
-  "decisions_total": 730,
-  "settled_evaluation_rows": 3420,
+  "decisions_total": 735,
+  "settled_evaluation_rows": 3445,
   "agents": {
     "technical": {
       "agent": "technical",
-      "samples": 843,
-      "hits": 310,
+      "samples": 848,
+      "hits": 312,
       "primary_metric": "direction_accuracy_pct",
-      "primary_metric_pct": 36.77,
+      "primary_metric_pct": 36.79,
       "by_state": {
         "unknown": {
           "n": 10,
@@ -25,19 +25,19 @@
           "accuracy_pct": 90.0
         },
         "weakening-participation": {
-          "n": 74,
-          "hits": 58,
-          "accuracy_pct": 78.38
+          "n": 75,
+          "hits": 59,
+          "accuracy_pct": 78.67
         },
         "fresh-long-buildup": {
-          "n": 292,
+          "n": 294,
           "hits": 96,
-          "accuracy_pct": 32.88
+          "accuracy_pct": 32.65
         },
         "short-covering": {
-          "n": 467,
-          "hits": 147,
-          "accuracy_pct": 31.48
+          "n": 469,
+          "hits": 148,
+          "accuracy_pct": 31.56
         }
       },
       "notes": [
@@ -47,13 +47,13 @@
     },
     "risk": {
       "agent": "risk",
-      "samples": 1303,
-      "hits": 899,
+      "samples": 1310,
+      "hits": 905,
       "primary_metric": "warning_support_pct",
-      "primary_metric_pct": 68.99,
-      "low_risk_samples": 2096,
-      "false_calm_count": 1284,
-      "false_calm_pct": 61.26,
+      "primary_metric_pct": 69.08,
+      "low_risk_samples": 2114,
+      "false_calm_count": 1292,
+      "false_calm_pct": 61.12,
       "notes": [
         "Warning support: guarded/medium/high/veto with >=1% adverse excursion.",
         "False calm: low risk with later >=2% adverse excursion."
@@ -61,9 +61,9 @@
     },
     "challenge": {
       "agent": "challenge",
-      "samples": 3395,
+      "samples": 3420,
       "fail_samples": 0,
-      "warn_samples": 3395,
+      "warn_samples": 3420,
       "pass_samples": 0,
       "hits": 0,
       "primary_metric": "fail_useful_pct",
