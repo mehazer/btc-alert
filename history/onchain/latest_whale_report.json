@@ -1,26 +1,22 @@
 {
   "agent": "whale-onchain",
   "model_version": "whale-shadow-v0.1-free",
-  "generated_at": "2026-12-31T19:37:21.189459+00:00",
+  "generated_at": "2027-01-01T01:13:37.759870+00:00",
   "execution_allowed": false,
   "telegram_enabled": false,
   "overview": {
     "source": "mempool.space",
     "fees": {
-      "fastestFee": 4,
+      "fastestFee": 1,
       "halfHourFee": 1,
       "hourFee": 1,
       "economyFee": 1,
       "minimumFee": 1
     },
-    "mempool_tx_count": 186059,
-    "mempool_vsize": 48318406,
+    "mempool_tx_count": 182791,
+    "mempool_vsize": 47345075,
     "hashrate_sample": {
       "hashrates": [
-        {
-          "timestamp": 1796083200,
-          "avgHashrate": 903720816120955800000
-        },
         {
           "timestamp": 1796169600,
           "avgHashrate": 1.012636045453716e+21
@@ -140,6 +136,10 @@
         {
           "timestamp": 1798675200,
           "avgHashrate": 967132933481012100000
+        },
+        {
+          "timestamp": 1798761600,
+          "avgHashrate": 995417410113113800000
         }
       ],
       "difficulty": [
@@ -156,7 +156,7 @@
           "adjustment": 0.9405530095100403
         }
       ],
-      "currentHashrate": 959333146865079000000,
+      "currentHashrate": 966654165184975600000,
       "currentDifficulty": 126670117964737.3
     }
   },
@@ -172,7 +172,7 @@
     "direction_bias": "Neutral",
     "impact_tier": "LOW",
     "notes": [
-      "Large gap between fastest and hour fee \u2014 priority fee pressure.",
+      "No extreme fee/mempool stress from free endpoints.",
       "Free APIs do not provide reliable labeled exchange whale flow without paid attribution data."
     ],
     "limitations": [
