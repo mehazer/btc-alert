@@ -62424,23 +62424,23 @@
     "symbol": "BTCUSDT",
     "timeframe": "4h",
     "horizon_bars": 12,
-    "status": "pending",
+    "status": "settled",
     "issued_at": "2026-12-29T12:00:42.143058+00:00",
     "direction": "down",
     "probability_low": 0.61,
     "probability_high": 0.7,
-    "forward_return_pct": null,
+    "forward_return_pct": -2.3062,
     "direction_correct": null,
-    "inside_move_band": null,
-    "invalidated": null,
+    "inside_move_band": true,
+    "invalidated": false,
     "notes": [
-      "Only 11/12 future bars available."
+      "Move of -2.3062% stayed inside the 2.422147% neutral band; not scored as directional."
     ],
     "baseline_directions": {
       "persistence": "down"
     },
-    "neutral_band_pct": null,
-    "outcome_label": null
+    "neutral_band_pct": 2.422147,
+    "outcome_label": "neutral"
   },
   {
     "agent": "forecast-evaluator",
@@ -62520,23 +62520,23 @@
     "symbol": "ETHUSDT",
     "timeframe": "4h",
     "horizon_bars": 12,
-    "status": "pending",
+    "status": "settled",
     "issued_at": "2026-12-29T12:00:42.145955+00:00",
     "direction": "down",
     "probability_low": 0.61,
     "probability_high": 0.7,
-    "forward_return_pct": null,
+    "forward_return_pct": -1.0641,
     "direction_correct": null,
-    "inside_move_band": null,
-    "invalidated": null,
+    "inside_move_band": false,
+    "invalidated": false,
     "notes": [
-      "Only 11/12 future bars available."
+      "Move of -1.0641% stayed inside the 2.781555% neutral band; not scored as directional."
     ],
     "baseline_directions": {
       "persistence": "down"
     },
-    "neutral_band_pct": null,
-    "outcome_label": null
+    "neutral_band_pct": 2.781555,
+    "outcome_label": "neutral"
   },
   {
     "agent": "forecast-evaluator",
@@ -62620,23 +62620,23 @@
     "symbol": "SOLUSDT",
     "timeframe": "4h",
     "horizon_bars": 12,
-    "status": "pending",
+    "status": "abstained",
     "issued_at": "2026-12-29T12:00:42.147714+00:00",
     "direction": "abstain",
     "probability_low": 0.45,
     "probability_high": 0.55,
-    "forward_return_pct": null,
+    "forward_return_pct": -3.1072,
     "direction_correct": null,
     "inside_move_band": null,
-    "invalidated": null,
+    "invalidated": false,
     "notes": [
-      "Only 11/12 future bars available."
+      "Forecast abstained — outcome retained for baselines; not scored for directional accuracy."
     ],
     "baseline_directions": {
       "persistence": "down"
     },
-    "neutral_band_pct": null,
-    "outcome_label": null
+    "neutral_band_pct": 2.726502,
+    "outcome_label": "down"
   },
   {
     "agent": "forecast-evaluator",
@@ -62720,23 +62720,23 @@
     "symbol": "ZECUSDT",
     "timeframe": "4h",
     "horizon_bars": 12,
-    "status": "pending",
+    "status": "abstained",
     "issued_at": "2026-12-29T12:00:42.149466+00:00",
     "direction": "abstain",
     "probability_low": 0.45,
     "probability_high": 0.55,
-    "forward_return_pct": null,
+    "forward_return_pct": 12.2065,
     "direction_correct": null,
     "inside_move_band": null,
-    "invalidated": null,
+    "invalidated": false,
     "notes": [
-      "Only 11/12 future bars available."
+      "Forecast abstained — outcome retained for baselines; not scored for directional accuracy."
     ],
     "baseline_directions": {
       "persistence": "down"
     },
-    "neutral_band_pct": null,
-    "outcome_label": null
+    "neutral_band_pct": 6.468249,
+    "outcome_label": "up"
   },
   {
     "agent": "forecast-evaluator",
@@ -62820,23 +62820,23 @@
     "symbol": "ZAMAUSDT",
     "timeframe": "4h",
     "horizon_bars": 12,
-    "status": "pending",
+    "status": "abstained",
     "issued_at": "2026-12-29T12:00:42.151047+00:00",
     "direction": "abstain",
     "probability_low": 0.45,
     "probability_high": 0.55,
-    "forward_return_pct": null,
+    "forward_return_pct": 12.3444,
     "direction_correct": null,
     "inside_move_band": null,
-    "invalidated": null,
+    "invalidated": false,
     "notes": [
-      "Only 11/12 future bars available."
+      "Forecast abstained — outcome retained for baselines; not scored for directional accuracy."
     ],
     "baseline_directions": {
       "persistence": "up"
     },
-    "neutral_band_pct": null,
-    "outcome_label": null
+    "neutral_band_pct": 3.962544,
+    "outcome_label": "up"
   },
   {
     "agent": "forecast-evaluator",
@@ -62930,7 +62930,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 10/12 future bars available."
+      "Only 11/12 future bars available."
     ],
     "baseline_directions": {
       "persistence": "down"
@@ -63030,7 +63030,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 10/12 future bars available."
+      "Only 11/12 future bars available."
     ],
     "baseline_directions": {
       "persistence": "down"
@@ -63130,7 +63130,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 10/12 future bars available."
+      "Only 11/12 future bars available."
     ],
     "baseline_directions": {
       "persistence": "up"
@@ -63230,7 +63230,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 10/12 future bars available."
+      "Only 11/12 future bars available."
     ],
     "baseline_directions": {
       "persistence": "up"
@@ -63324,7 +63324,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 10/12 future bars available."
+      "Only 11/12 future bars available."
     ],
     "baseline_directions": {
       "persistence": "down"
@@ -63424,7 +63424,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 9/12 future bars available."
+      "Only 10/12 future bars available."
     ],
     "baseline_directions": {
       "persistence": "down"
@@ -63524,7 +63524,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 9/12 future bars available."
+      "Only 10/12 future bars available."
     ],
     "baseline_directions": {
       "persistence": "down"
@@ -63624,7 +63624,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 9/12 future bars available."
+      "Only 10/12 future bars available."
     ],
     "baseline_directions": {
       "persistence": "down"
@@ -63724,7 +63724,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 9/12 future bars available."
+      "Only 10/12 future bars available."
     ],
     "baseline_directions": {
       "persistence": "up"
@@ -63818,7 +63818,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 9/12 future bars available."
+      "Only 10/12 future bars available."
     ],
     "baseline_directions": {
       "persistence": "up"
@@ -63918,7 +63918,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 8/12 future bars available."
+      "Only 9/12 future bars available."
     ],
     "baseline_directions": {
       "persistence": "up"
@@ -64014,7 +64014,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 8/12 future bars available."
+      "Only 9/12 future bars available."
     ],
     "baseline_directions": {
       "persistence": "up"
@@ -64112,7 +64112,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 8/12 future bars available."
+      "Only 9/12 future bars available."
     ],
     "baseline_directions": {
       "persistence": "up"
@@ -64208,7 +64208,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 8/12 future bars available."
+      "Only 9/12 future bars available."
     ],
     "baseline_directions": {
       "persistence": "up"
@@ -64302,7 +64302,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 8/12 future bars available."
+      "Only 9/12 future bars available."
     ],
     "baseline_directions": {
       "persistence": "up"
@@ -64402,7 +64402,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 7/12 future bars available."
+      "Only 8/12 future bars available."
     ],
     "baseline_directions": {
       "persistence": "up"
@@ -64502,7 +64502,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 7/12 future bars available."
+      "Only 8/12 future bars available."
     ],
     "baseline_directions": {
       "persistence": "up"
@@ -64602,7 +64602,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 7/12 future bars available."
+      "Only 8/12 future bars available."
     ],
     "baseline_directions": {
       "persistence": "down"
@@ -64702,7 +64702,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 7/12 future bars available."
+      "Only 8/12 future bars available."
     ],
     "baseline_directions": {
       "persistence": "down"
@@ -64802,7 +64802,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 7/12 future bars available."
+      "Only 8/12 future bars available."
     ],
     "baseline_directions": {
       "persistence": "up"
@@ -64902,7 +64902,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 6/12 future bars available."
+      "Only 7/12 future bars available."
     ],
     "baseline_directions": {
       "persistence": "up"
@@ -65002,7 +65002,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 6/12 future bars available."
+      "Only 7/12 future bars available."
     ],
     "baseline_directions": {
       "persistence": "up"
@@ -65102,7 +65102,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 6/12 future bars available."
+      "Only 7/12 future bars available."
     ],
     "baseline_directions": {
       "persistence": "up"
@@ -65202,7 +65202,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 6/12 future bars available."
+      "Only 7/12 future bars available."
     ],
     "baseline_directions": {
       "persistence": "up"
@@ -65302,7 +65302,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 6/12 future bars available."
+      "Only 7/12 future bars available."
     ],
     "baseline_directions": {
       "persistence": "up"
@@ -65363,23 +65363,21 @@
     "symbol": "BTCUSDT",
     "timeframe": "4h",
     "horizon_bars": 6,
-    "status": "pending",
+    "status": "settled",
     "issued_at": "2026-12-31T11:57:01.524113+00:00",
     "direction": "up",
     "probability_low": 0.5,
     "probability_high": 0.56,
-    "forward_return_pct": null,
-    "direction_correct": null,
-    "inside_move_band": null,
-    "invalidated": null,
-    "notes": [
-      "Only 5/6 future bars available."
-    ],
+    "forward_return_pct": -7.9806,
+    "direction_correct": false,
+    "inside_move_band": false,
+    "invalidated": false,
+    "notes": [],
     "baseline_directions": {
       "persistence": "up"
     },
-    "neutral_band_pct": null,
-    "outcome_label": null
+    "neutral_band_pct": 1.727158,
+    "outcome_label": "down"
   },
   {
     "agent": "forecast-evaluator",
@@ -65398,7 +65396,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 5/12 future bars available."
+      "Only 6/12 future bars available."
     ],
     "baseline_directions": {
       "persistence": "up"
@@ -65459,23 +65457,21 @@
     "symbol": "ETHUSDT",
     "timeframe": "4h",
     "horizon_bars": 6,
-    "status": "pending",
+    "status": "settled",
     "issued_at": "2026-12-31T11:57:01.527290+00:00",
     "direction": "up",
     "probability_low": 0.5,
     "probability_high": 0.56,
-    "forward_return_pct": null,
-    "direction_correct": null,
-    "inside_move_band": null,
-    "invalidated": null,
-    "notes": [
-      "Only 5/6 future bars available."
-    ],
+    "forward_return_pct": -6.8966,
+    "direction_correct": false,
+    "inside_move_band": false,
+    "invalidated": false,
+    "notes": [],
     "baseline_directions": {
       "persistence": "up"
     },
-    "neutral_band_pct": null,
-    "outcome_label": null
+    "neutral_band_pct": 1.957973,
+    "outcome_label": "down"
   },
   {
     "agent": "forecast-evaluator",
@@ -65494,7 +65490,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 5/12 future bars available."
+      "Only 6/12 future bars available."
     ],
     "baseline_directions": {
       "persistence": "up"
@@ -65559,23 +65555,23 @@
     "symbol": "SOLUSDT",
     "timeframe": "4h",
     "horizon_bars": 6,
-    "status": "pending",
+    "status": "abstained",
     "issued_at": "2026-12-31T11:57:01.529305+00:00",
     "direction": "abstain",
     "probability_low": 0.45,
     "probability_high": 0.55,
-    "forward_return_pct": null,
+    "forward_return_pct": -5.4572,
     "direction_correct": null,
     "inside_move_band": null,
-    "invalidated": null,
+    "invalidated": false,
     "notes": [
-      "Only 5/6 future bars available."
+      "Forecast abstained — outcome retained for baselines; not scored for directional accuracy."
     ],
     "baseline_directions": {
       "persistence": "up"
     },
-    "neutral_band_pct": null,
-    "outcome_label": null
+    "neutral_band_pct": 1.683773,
+    "outcome_label": "down"
   },
   {
     "agent": "forecast-evaluator",
@@ -65594,7 +65590,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 5/12 future bars available."
+      "Only 6/12 future bars available."
     ],
     "baseline_directions": {
       "persistence": "up"
@@ -65657,23 +65653,21 @@
     "symbol": "ZECUSDT",
     "timeframe": "4h",
     "horizon_bars": 6,
-    "status": "pending",
+    "status": "settled",
     "issued_at": "2026-12-31T11:57:01.531258+00:00",
     "direction": "up",
     "probability_low": 0.55,
     "probability_high": 0.64,
-    "forward_return_pct": null,
-    "direction_correct": null,
-    "inside_move_band": null,
-    "invalidated": null,
-    "notes": [
-      "Only 5/6 future bars available."
-    ],
+    "forward_return_pct": -13.3719,
+    "direction_correct": false,
+    "inside_move_band": false,
+    "invalidated": false,
+    "notes": [],
     "baseline_directions": {
       "persistence": "up"
     },
-    "neutral_band_pct": null,
-    "outcome_label": null
+    "neutral_band_pct": 4.349593,
+    "outcome_label": "down"
   },
   {
     "agent": "forecast-evaluator",
@@ -65692,7 +65686,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 5/12 future bars available."
+      "Only 6/12 future bars available."
     ],
     "baseline_directions": {
       "persistence": "up"
@@ -65753,23 +65747,21 @@
     "symbol": "ZAMAUSDT",
     "timeframe": "4h",
     "horizon_bars": 6,
-    "status": "pending",
+    "status": "settled",
     "issued_at": "2026-12-31T11:57:01.533067+00:00",
     "direction": "up",
     "probability_low": 0.55,
     "probability_high": 0.64,
-    "forward_return_pct": null,
-    "direction_correct": null,
-    "inside_move_band": null,
-    "invalidated": null,
-    "notes": [
-      "Only 5/6 future bars available."
-    ],
+    "forward_return_pct": -21.2636,
+    "direction_correct": false,
+    "inside_move_band": false,
+    "invalidated": false,
+    "notes": [],
     "baseline_directions": {
       "persistence": "up"
     },
-    "neutral_band_pct": null,
-    "outcome_label": null
+    "neutral_band_pct": 5.730456,
+    "outcome_label": "down"
   },
   {
     "agent": "forecast-evaluator",
@@ -65788,7 +65780,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 5/12 future bars available."
+      "Only 6/12 future bars available."
     ],
     "baseline_directions": {
       "persistence": "up"
@@ -65863,7 +65855,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 4/6 future bars available."
+      "Only 5/6 future bars available."
     ],
     "baseline_directions": {
       "persistence": "down"
@@ -65888,7 +65880,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 4/12 future bars available."
+      "Only 5/12 future bars available."
     ],
     "baseline_directions": {
       "persistence": "down"
@@ -65963,7 +65955,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 4/6 future bars available."
+      "Only 5/6 future bars available."
     ],
     "baseline_directions": {
       "persistence": "down"
@@ -65988,7 +65980,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 4/12 future bars available."
+      "Only 5/12 future bars available."
     ],
     "baseline_directions": {
       "persistence": "down"
@@ -66063,7 +66055,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 4/6 future bars available."
+      "Only 5/6 future bars available."
     ],
     "baseline_directions": {
       "persistence": "down"
@@ -66088,7 +66080,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 4/12 future bars available."
+      "Only 5/12 future bars available."
     ],
     "baseline_directions": {
       "persistence": "down"
@@ -66163,7 +66155,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 4/6 future bars available."
+      "Only 5/6 future bars available."
     ],
     "baseline_directions": {
       "persistence": "down"
@@ -66188,7 +66180,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 4/12 future bars available."
+      "Only 5/12 future bars available."
     ],
     "baseline_directions": {
       "persistence": "down"
@@ -66263,7 +66255,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 4/6 future bars available."
+      "Only 5/6 future bars available."
     ],
     "baseline_directions": {
       "persistence": "down"
@@ -66288,7 +66280,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 4/12 future bars available."
+      "Only 5/12 future bars available."
     ],
     "baseline_directions": {
       "persistence": "down"
@@ -66363,7 +66355,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 3/6 future bars available."
+      "Only 4/6 future bars available."
     ],
     "baseline_directions": {
       "persistence": "down"
@@ -66388,7 +66380,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 3/12 future bars available."
+      "Only 4/12 future bars available."
     ],
     "baseline_directions": {
       "persistence": "down"
@@ -66463,7 +66455,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 3/6 future bars available."
+      "Only 4/6 future bars available."
     ],
     "baseline_directions": {
       "persistence": "down"
@@ -66488,7 +66480,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 3/12 future bars available."
+      "Only 4/12 future bars available."
     ],
     "baseline_directions": {
       "persistence": "down"
@@ -66563,7 +66555,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 3/6 future bars available."
+      "Only 4/6 future bars available."
     ],
     "baseline_directions": {
       "persistence": "down"
@@ -66588,7 +66580,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 3/12 future bars available."
+      "Only 4/12 future bars available."
     ],
     "baseline_directions": {
       "persistence": "down"
@@ -66663,7 +66655,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 3/6 future bars available."
+      "Only 4/6 future bars available."
     ],
     "baseline_directions": {
       "persistence": "down"
@@ -66688,7 +66680,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 3/12 future bars available."
+      "Only 4/12 future bars available."
     ],
     "baseline_directions": {
       "persistence": "down"
@@ -66763,7 +66755,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 3/6 future bars available."
+      "Only 4/6 future bars available."
     ],
     "baseline_directions": {
       "persistence": "down"
@@ -66788,7 +66780,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 3/12 future bars available."
+      "Only 4/12 future bars available."
     ],
     "baseline_directions": {
       "persistence": "down"
@@ -66828,23 +66820,23 @@
     "symbol": "BTCUSDT",
     "timeframe": "4h",
     "horizon_bars": 3,
-    "status": "pending",
+    "status": "abstained",
     "issued_at": "2027-01-01T12:12:23.322053+00:00",
     "direction": "abstain",
     "probability_low": 0.45,
     "probability_high": 0.55,
-    "forward_return_pct": null,
+    "forward_return_pct": -4.6387,
     "direction_correct": null,
     "inside_move_band": null,
-    "invalidated": null,
+    "invalidated": false,
     "notes": [
-      "Only 2/3 future bars available."
+      "Forecast abstained — outcome retained for baselines; not scored for directional accuracy."
     ],
     "baseline_directions": {
       "persistence": "up"
     },
-    "neutral_band_pct": null,
-    "outcome_label": null
+    "neutral_band_pct": 1.233492,
+    "outcome_label": "down"
   },
   {
     "agent": "forecast-evaluator",
@@ -66863,7 +66855,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 2/6 future bars available."
+      "Only 3/6 future bars available."
     ],
     "baseline_directions": {
       "persistence": "up"
@@ -66888,7 +66880,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 2/12 future bars available."
+      "Only 3/12 future bars available."
     ],
     "baseline_directions": {
       "persistence": "up"
@@ -66928,23 +66920,21 @@
     "symbol": "ETHUSDT",
     "timeframe": "4h",
     "horizon_bars": 3,
-    "status": "pending",
+    "status": "settled",
     "issued_at": "2027-01-01T12:12:23.324740+00:00",
     "direction": "up",
     "probability_low": 0.66,
     "probability_high": 0.74,
-    "forward_return_pct": null,
-    "direction_correct": null,
-    "inside_move_band": null,
-    "invalidated": null,
-    "notes": [
-      "Only 2/3 future bars available."
-    ],
+    "forward_return_pct": -5.0663,
+    "direction_correct": false,
+    "inside_move_band": false,
+    "invalidated": false,
+    "notes": [],
     "baseline_directions": {
       "persistence": "up"
     },
-    "neutral_band_pct": null,
-    "outcome_label": null
+    "neutral_band_pct": 1.267186,
+    "outcome_label": "down"
   },
   {
     "agent": "forecast-evaluator",
@@ -66963,7 +66953,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 2/6 future bars available."
+      "Only 3/6 future bars available."
     ],
     "baseline_directions": {
       "persistence": "up"
@@ -66988,7 +66978,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 2/12 future bars available."
+      "Only 3/12 future bars available."
     ],
     "baseline_directions": {
       "persistence": "up"
@@ -67028,23 +67018,23 @@
     "symbol": "SOLUSDT",
     "timeframe": "4h",
     "horizon_bars": 3,
-    "status": "pending",
+    "status": "abstained",
     "issued_at": "2027-01-01T12:12:23.326402+00:00",
     "direction": "abstain",
     "probability_low": 0.45,
     "probability_high": 0.55,
-    "forward_return_pct": null,
+    "forward_return_pct": -4.9588,
     "direction_correct": null,
     "inside_move_band": null,
-    "invalidated": null,
+    "invalidated": false,
     "notes": [
-      "Only 2/3 future bars available."
+      "Forecast abstained — outcome retained for baselines; not scored for directional accuracy."
     ],
     "baseline_directions": {
       "persistence": "up"
     },
-    "neutral_band_pct": null,
-    "outcome_label": null
+    "neutral_band_pct": 1.036032,
+    "outcome_label": "down"
   },
   {
     "agent": "forecast-evaluator",
@@ -67063,7 +67053,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 2/6 future bars available."
+      "Only 3/6 future bars available."
     ],
     "baseline_directions": {
       "persistence": "up"
@@ -67088,7 +67078,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 2/12 future bars available."
+      "Only 3/12 future bars available."
     ],
     "baseline_directions": {
       "persistence": "up"
@@ -67128,23 +67118,21 @@
     "symbol": "ZECUSDT",
     "timeframe": "4h",
     "horizon_bars": 3,
-    "status": "pending",
+    "status": "settled",
     "issued_at": "2027-01-01T12:12:23.328003+00:00",
     "direction": "up",
     "probability_low": 0.58,
     "probability_high": 0.66,
-    "forward_return_pct": null,
-    "direction_correct": null,
-    "inside_move_band": null,
-    "invalidated": null,
-    "notes": [
-      "Only 2/3 future bars available."
-    ],
+    "forward_return_pct": -11.1198,
+    "direction_correct": false,
+    "inside_move_band": false,
+    "invalidated": false,
+    "notes": [],
     "baseline_directions": {
       "persistence": "up"
     },
-    "neutral_band_pct": null,
-    "outcome_label": null
+    "neutral_band_pct": 2.720777,
+    "outcome_label": "down"
   },
   {
     "agent": "forecast-evaluator",
@@ -67163,7 +67151,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 2/6 future bars available."
+      "Only 3/6 future bars available."
     ],
     "baseline_directions": {
       "persistence": "up"
@@ -67188,7 +67176,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 2/12 future bars available."
+      "Only 3/12 future bars available."
     ],
     "baseline_directions": {
       "persistence": "up"
@@ -67228,23 +67216,23 @@
     "symbol": "ZAMAUSDT",
     "timeframe": "4h",
     "horizon_bars": 3,
-    "status": "pending",
+    "status": "abstained",
     "issued_at": "2027-01-01T12:12:23.329491+00:00",
     "direction": "abstain",
     "probability_low": 0.45,
     "probability_high": 0.55,
-    "forward_return_pct": null,
+    "forward_return_pct": -16.3536,
     "direction_correct": null,
     "inside_move_band": null,
-    "invalidated": null,
+    "invalidated": false,
     "notes": [
-      "Only 2/3 future bars available."
+      "Forecast abstained — outcome retained for baselines; not scored for directional accuracy."
     ],
     "baseline_directions": {
       "persistence": "up"
     },
-    "neutral_band_pct": null,
-    "outcome_label": null
+    "neutral_band_pct": 4.327359,
+    "outcome_label": "down"
   },
   {
     "agent": "forecast-evaluator",
@@ -67263,7 +67251,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 2/6 future bars available."
+      "Only 3/6 future bars available."
     ],
     "baseline_directions": {
       "persistence": "up"
@@ -67288,7 +67276,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 2/12 future bars available."
+      "Only 3/12 future bars available."
     ],
     "baseline_directions": {
       "persistence": "up"
@@ -67338,7 +67326,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 1/3 future bars available."
+      "Only 2/3 future bars available."
     ],
     "baseline_directions": {
       "persistence": "down"
@@ -67363,7 +67351,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 1/6 future bars available."
+      "Only 2/6 future bars available."
     ],
     "baseline_directions": {
       "persistence": "down"
@@ -67388,7 +67376,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 1/12 future bars available."
+      "Only 2/12 future bars available."
     ],
     "baseline_directions": {
       "persistence": "down"
@@ -67438,7 +67426,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 1/3 future bars available."
+      "Only 2/3 future bars available."
     ],
     "baseline_directions": {
       "persistence": "down"
@@ -67463,7 +67451,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 1/6 future bars available."
+      "Only 2/6 future bars available."
     ],
     "baseline_directions": {
       "persistence": "down"
@@ -67488,7 +67476,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 1/12 future bars available."
+      "Only 2/12 future bars available."
     ],
     "baseline_directions": {
       "persistence": "down"
@@ -67538,7 +67526,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 1/3 future bars available."
+      "Only 2/3 future bars available."
     ],
     "baseline_directions": {
       "persistence": "up"
@@ -67563,7 +67551,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 1/6 future bars available."
+      "Only 2/6 future bars available."
     ],
     "baseline_directions": {
       "persistence": "up"
@@ -67588,7 +67576,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 1/12 future bars available."
+      "Only 2/12 future bars available."
     ],
     "baseline_directions": {
       "persistence": "up"
@@ -67638,7 +67626,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 1/3 future bars available."
+      "Only 2/3 future bars available."
     ],
     "baseline_directions": {
       "persistence": "up"
@@ -67663,7 +67651,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 1/6 future bars available."
+      "Only 2/6 future bars available."
     ],
     "baseline_directions": {
       "persistence": "up"
@@ -67688,7 +67676,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 1/12 future bars available."
+      "Only 2/12 future bars available."
     ],
     "baseline_directions": {
       "persistence": "up"
@@ -67738,7 +67726,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 1/3 future bars available."
+      "Only 2/3 future bars available."
     ],
     "baseline_directions": {
       "persistence": "down"
@@ -67755,6 +67743,106 @@
     "horizon_bars": 6,
     "status": "pending",
     "issued_at": "2027-01-01T21:58:06.521782+00:00",
+    "direction": "abstain",
+    "probability_low": 0.45,
+    "probability_high": 0.55,
+    "forward_return_pct": null,
+    "direction_correct": null,
+    "inside_move_band": null,
+    "invalidated": null,
+    "notes": [
+      "Only 2/6 future bars available."
+    ],
+    "baseline_directions": {
+      "persistence": "down"
+    },
+    "neutral_band_pct": null,
+    "outcome_label": null
+  },
+  {
+    "agent": "forecast-evaluator",
+    "forecast_id": "fc-0927ab179e0d",
+    "run_id": "shadow-20270101T215804Z-c979753c",
+    "symbol": "ZAMAUSDT",
+    "timeframe": "4h",
+    "horizon_bars": 12,
+    "status": "pending",
+    "issued_at": "2027-01-01T21:58:06.521782+00:00",
+    "direction": "abstain",
+    "probability_low": 0.45,
+    "probability_high": 0.55,
+    "forward_return_pct": null,
+    "direction_correct": null,
+    "inside_move_band": null,
+    "invalidated": null,
+    "notes": [
+      "Only 2/12 future bars available."
+    ],
+    "baseline_directions": {
+      "persistence": "down"
+    },
+    "neutral_band_pct": null,
+    "outcome_label": null
+  },
+  {
+    "agent": "forecast-evaluator",
+    "forecast_id": "fc-0b5dc91c0fc4",
+    "run_id": "shadow-20270102T045530Z-6988c991",
+    "symbol": "BTCUSDT",
+    "timeframe": "4h",
+    "horizon_bars": 1,
+    "status": "abstained",
+    "issued_at": "2027-01-02T04:55:33.573878+00:00",
+    "direction": "abstain",
+    "probability_low": 0.45,
+    "probability_high": 0.55,
+    "forward_return_pct": -0.2494,
+    "direction_correct": null,
+    "inside_move_band": null,
+    "invalidated": false,
+    "notes": [
+      "Forecast abstained — outcome retained for baselines; not scored for directional accuracy."
+    ],
+    "baseline_directions": {
+      "persistence": "down"
+    },
+    "neutral_band_pct": 0.812227,
+    "outcome_label": "neutral"
+  },
+  {
+    "agent": "forecast-evaluator",
+    "forecast_id": "fc-0b5dc91c0fc4",
+    "run_id": "shadow-20270102T045530Z-6988c991",
+    "symbol": "BTCUSDT",
+    "timeframe": "4h",
+    "horizon_bars": 3,
+    "status": "pending",
+    "issued_at": "2027-01-02T04:55:33.573878+00:00",
+    "direction": "abstain",
+    "probability_low": 0.45,
+    "probability_high": 0.55,
+    "forward_return_pct": null,
+    "direction_correct": null,
+    "inside_move_band": null,
+    "invalidated": null,
+    "notes": [
+      "Only 1/3 future bars available."
+    ],
+    "baseline_directions": {
+      "persistence": "down"
+    },
+    "neutral_band_pct": null,
+    "outcome_label": null
+  },
+  {
+    "agent": "forecast-evaluator",
+    "forecast_id": "fc-0b5dc91c0fc4",
+    "run_id": "shadow-20270102T045530Z-6988c991",
+    "symbol": "BTCUSDT",
+    "timeframe": "4h",
+    "horizon_bars": 6,
+    "status": "pending",
+    "issued_at": "2027-01-02T04:55:33.573878+00:00",
     "direction": "abstain",
     "probability_low": 0.45,
     "probability_high": 0.55,
@@ -67773,13 +67861,13 @@
   },
   {
     "agent": "forecast-evaluator",
-    "forecast_id": "fc-0927ab179e0d",
-    "run_id": "shadow-20270101T215804Z-c979753c",
-    "symbol": "ZAMAUSDT",
+    "forecast_id": "fc-0b5dc91c0fc4",
+    "run_id": "shadow-20270102T045530Z-6988c991",
+    "symbol": "BTCUSDT",
     "timeframe": "4h",
     "horizon_bars": 12,
     "status": "pending",
-    "issued_at": "2027-01-01T21:58:06.521782+00:00",
+    "issued_at": "2027-01-02T04:55:33.573878+00:00",
     "direction": "abstain",
     "probability_low": 0.45,
     "probability_high": 0.55,
@@ -67798,128 +67886,28 @@
   },
   {
     "agent": "forecast-evaluator",
-    "forecast_id": "fc-0b5dc91c0fc4",
-    "run_id": "shadow-20270102T045530Z-6988c991",
-    "symbol": "BTCUSDT",
-    "timeframe": "4h",
-    "horizon_bars": 1,
-    "status": "pending",
-    "issued_at": "2027-01-02T04:55:33.573878+00:00",
-    "direction": "abstain",
-    "probability_low": 0.45,
-    "probability_high": 0.55,
-    "forward_return_pct": null,
-    "direction_correct": null,
-    "inside_move_band": null,
-    "invalidated": null,
-    "notes": [
-      "Only 0/1 future bars available."
-    ],
-    "baseline_directions": {
-      "persistence": "down"
-    },
-    "neutral_band_pct": null,
-    "outcome_label": null
-  },
-  {
-    "agent": "forecast-evaluator",
-    "forecast_id": "fc-0b5dc91c0fc4",
-    "run_id": "shadow-20270102T045530Z-6988c991",
-    "symbol": "BTCUSDT",
-    "timeframe": "4h",
-    "horizon_bars": 3,
-    "status": "pending",
-    "issued_at": "2027-01-02T04:55:33.573878+00:00",
-    "direction": "abstain",
-    "probability_low": 0.45,
-    "probability_high": 0.55,
-    "forward_return_pct": null,
-    "direction_correct": null,
-    "inside_move_band": null,
-    "invalidated": null,
-    "notes": [
-      "Only 0/3 future bars available."
-    ],
-    "baseline_directions": {
-      "persistence": "down"
-    },
-    "neutral_band_pct": null,
-    "outcome_label": null
-  },
-  {
-    "agent": "forecast-evaluator",
-    "forecast_id": "fc-0b5dc91c0fc4",
-    "run_id": "shadow-20270102T045530Z-6988c991",
-    "symbol": "BTCUSDT",
-    "timeframe": "4h",
-    "horizon_bars": 6,
-    "status": "pending",
-    "issued_at": "2027-01-02T04:55:33.573878+00:00",
-    "direction": "abstain",
-    "probability_low": 0.45,
-    "probability_high": 0.55,
-    "forward_return_pct": null,
-    "direction_correct": null,
-    "inside_move_band": null,
-    "invalidated": null,
-    "notes": [
-      "Only 0/6 future bars available."
-    ],
-    "baseline_directions": {
-      "persistence": "down"
-    },
-    "neutral_band_pct": null,
-    "outcome_label": null
-  },
-  {
-    "agent": "forecast-evaluator",
-    "forecast_id": "fc-0b5dc91c0fc4",
-    "run_id": "shadow-20270102T045530Z-6988c991",
-    "symbol": "BTCUSDT",
-    "timeframe": "4h",
-    "horizon_bars": 12,
-    "status": "pending",
-    "issued_at": "2027-01-02T04:55:33.573878+00:00",
-    "direction": "abstain",
-    "probability_low": 0.45,
-    "probability_high": 0.55,
-    "forward_return_pct": null,
-    "direction_correct": null,
-    "inside_move_band": null,
-    "invalidated": null,
-    "notes": [
-      "Only 0/12 future bars available."
-    ],
-    "baseline_directions": {
-      "persistence": "down"
-    },
-    "neutral_band_pct": null,
-    "outcome_label": null
-  },
-  {
-    "agent": "forecast-evaluator",
     "forecast_id": "fc-c469c156a009",
     "run_id": "shadow-20270102T045530Z-6988c991",
     "symbol": "ETHUSDT",
     "timeframe": "4h",
     "horizon_bars": 1,
-    "status": "pending",
+    "status": "abstained",
     "issued_at": "2027-01-02T04:55:33.577134+00:00",
     "direction": "abstain",
     "probability_low": 0.45,
     "probability_high": 0.55,
-    "forward_return_pct": null,
+    "forward_return_pct": -0.7931,
     "direction_correct": null,
     "inside_move_band": null,
-    "invalidated": null,
+    "invalidated": false,
     "notes": [
-      "Only 0/1 future bars available."
+      "Forecast abstained — outcome retained for baselines; not scored for directional accuracy."
     ],
     "baseline_directions": {
       "persistence": "down"
     },
-    "neutral_band_pct": null,
-    "outcome_label": null
+    "neutral_band_pct": 0.858785,
+    "outcome_label": "neutral"
   },
   {
     "agent": "forecast-evaluator",
@@ -67938,7 +67926,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 0/3 future bars available."
+      "Only 1/3 future bars available."
     ],
     "baseline_directions": {
       "persistence": "down"
@@ -67963,7 +67951,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 0/6 future bars available."
+      "Only 1/6 future bars available."
     ],
     "baseline_directions": {
       "persistence": "down"
@@ -67988,7 +67976,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 0/12 future bars available."
+      "Only 1/12 future bars available."
     ],
     "baseline_directions": {
       "persistence": "down"
@@ -68003,23 +67991,23 @@
     "symbol": "SOLUSDT",
     "timeframe": "4h",
     "horizon_bars": 1,
-    "status": "pending",
+    "status": "settled",
     "issued_at": "2027-01-02T04:55:33.579336+00:00",
     "direction": "down",
     "probability_low": 0.66,
     "probability_high": 0.74,
-    "forward_return_pct": null,
+    "forward_return_pct": -0.6373,
     "direction_correct": null,
-    "inside_move_band": null,
-    "invalidated": null,
+    "inside_move_band": true,
+    "invalidated": false,
     "notes": [
-      "Only 0/1 future bars available."
+      "Move of -0.6373% stayed inside the 0.752851% neutral band; not scored as directional."
     ],
     "baseline_directions": {
       "persistence": "down"
     },
-    "neutral_band_pct": null,
-    "outcome_label": null
+    "neutral_band_pct": 0.752851,
+    "outcome_label": "neutral"
   },
   {
     "agent": "forecast-evaluator",
@@ -68038,7 +68026,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 0/3 future bars available."
+      "Only 1/3 future bars available."
     ],
     "baseline_directions": {
       "persistence": "down"
@@ -68063,7 +68051,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 0/6 future bars available."
+      "Only 1/6 future bars available."
     ],
     "baseline_directions": {
       "persistence": "down"
@@ -68088,7 +68076,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 0/12 future bars available."
+      "Only 1/12 future bars available."
     ],
     "baseline_directions": {
       "persistence": "down"
@@ -68103,23 +68091,21 @@
     "symbol": "ZECUSDT",
     "timeframe": "4h",
     "horizon_bars": 1,
-    "status": "pending",
+    "status": "settled",
     "issued_at": "2027-01-02T04:55:33.581477+00:00",
     "direction": "down",
     "probability_low": 0.66,
     "probability_high": 0.74,
-    "forward_return_pct": null,
-    "direction_correct": null,
-    "inside_move_band": null,
-    "invalidated": null,
-    "notes": [
-      "Only 0/1 future bars available."
-    ],
+    "forward_return_pct": -5.1636,
+    "direction_correct": true,
+    "inside_move_band": false,
+    "invalidated": false,
+    "notes": [],
     "baseline_directions": {
       "persistence": "down"
     },
-    "neutral_band_pct": null,
-    "outcome_label": null
+    "neutral_band_pct": 1.785189,
+    "outcome_label": "down"
   },
   {
     "agent": "forecast-evaluator",
@@ -68138,7 +68124,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 0/3 future bars available."
+      "Only 1/3 future bars available."
     ],
     "baseline_directions": {
       "persistence": "down"
@@ -68163,7 +68149,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 0/6 future bars available."
+      "Only 1/6 future bars available."
     ],
     "baseline_directions": {
       "persistence": "down"
@@ -68188,7 +68174,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 0/12 future bars available."
+      "Only 1/12 future bars available."
     ],
     "baseline_directions": {
       "persistence": "down"
@@ -68203,23 +68189,23 @@
     "symbol": "ZAMAUSDT",
     "timeframe": "4h",
     "horizon_bars": 1,
-    "status": "pending",
+    "status": "abstained",
     "issued_at": "2027-01-02T04:55:33.583437+00:00",
     "direction": "abstain",
     "probability_low": 0.45,
     "probability_high": 0.55,
-    "forward_return_pct": null,
+    "forward_return_pct": -7.8366,
     "direction_correct": null,
     "inside_move_band": null,
-    "invalidated": null,
+    "invalidated": false,
     "notes": [
-      "Only 0/1 future bars available."
+      "Forecast abstained — outcome retained for baselines; not scored for directional accuracy."
     ],
     "baseline_directions": {
       "persistence": "down"
     },
-    "neutral_band_pct": null,
-    "outcome_label": null
+    "neutral_band_pct": 2.664236,
+    "outcome_label": "down"
   },
   {
     "agent": "forecast-evaluator",
@@ -68238,7 +68224,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 0/3 future bars available."
+      "Only 1/3 future bars available."
     ],
     "baseline_directions": {
       "persistence": "down"
@@ -68263,7 +68249,7 @@
     "inside_move_band": null,
     "invalidated": null,
     "notes": [
-      "Only 0/6 future bars available."
+      "Only 1/6 future bars available."
     ],
     "baseline_directions": {
       "persistence": "down"
@@ -68280,6 +68266,506 @@
     "horizon_bars": 12,
     "status": "pending",
     "issued_at": "2027-01-02T04:55:33.583437+00:00",
+    "direction": "abstain",
+    "probability_low": 0.45,
+    "probability_high": 0.55,
+    "forward_return_pct": null,
+    "direction_correct": null,
+    "inside_move_band": null,
+    "invalidated": null,
+    "notes": [
+      "Only 1/12 future bars available."
+    ],
+    "baseline_directions": {
+      "persistence": "down"
+    },
+    "neutral_band_pct": null,
+    "outcome_label": null
+  },
+  {
+    "agent": "forecast-evaluator",
+    "forecast_id": "fc-0062ff6c6672",
+    "run_id": "shadow-20270102T150628Z-d5835996",
+    "symbol": "BTCUSDT",
+    "timeframe": "4h",
+    "horizon_bars": 1,
+    "status": "pending",
+    "issued_at": "2027-01-02T15:06:31.651860+00:00",
+    "direction": "up",
+    "probability_low": 0.52,
+    "probability_high": 0.58,
+    "forward_return_pct": null,
+    "direction_correct": null,
+    "inside_move_band": null,
+    "invalidated": null,
+    "notes": [
+      "Only 0/1 future bars available."
+    ],
+    "baseline_directions": {
+      "persistence": "down"
+    },
+    "neutral_band_pct": null,
+    "outcome_label": null
+  },
+  {
+    "agent": "forecast-evaluator",
+    "forecast_id": "fc-0062ff6c6672",
+    "run_id": "shadow-20270102T150628Z-d5835996",
+    "symbol": "BTCUSDT",
+    "timeframe": "4h",
+    "horizon_bars": 3,
+    "status": "pending",
+    "issued_at": "2027-01-02T15:06:31.651860+00:00",
+    "direction": "up",
+    "probability_low": 0.52,
+    "probability_high": 0.58,
+    "forward_return_pct": null,
+    "direction_correct": null,
+    "inside_move_band": null,
+    "invalidated": null,
+    "notes": [
+      "Only 0/3 future bars available."
+    ],
+    "baseline_directions": {
+      "persistence": "down"
+    },
+    "neutral_band_pct": null,
+    "outcome_label": null
+  },
+  {
+    "agent": "forecast-evaluator",
+    "forecast_id": "fc-0062ff6c6672",
+    "run_id": "shadow-20270102T150628Z-d5835996",
+    "symbol": "BTCUSDT",
+    "timeframe": "4h",
+    "horizon_bars": 6,
+    "status": "pending",
+    "issued_at": "2027-01-02T15:06:31.651860+00:00",
+    "direction": "up",
+    "probability_low": 0.5,
+    "probability_high": 0.56,
+    "forward_return_pct": null,
+    "direction_correct": null,
+    "inside_move_band": null,
+    "invalidated": null,
+    "notes": [
+      "Only 0/6 future bars available."
+    ],
+    "baseline_directions": {
+      "persistence": "down"
+    },
+    "neutral_band_pct": null,
+    "outcome_label": null
+  },
+  {
+    "agent": "forecast-evaluator",
+    "forecast_id": "fc-0062ff6c6672",
+    "run_id": "shadow-20270102T150628Z-d5835996",
+    "symbol": "BTCUSDT",
+    "timeframe": "4h",
+    "horizon_bars": 12,
+    "status": "pending",
+    "issued_at": "2027-01-02T15:06:31.651860+00:00",
+    "direction": "up",
+    "probability_low": 0.5,
+    "probability_high": 0.54,
+    "forward_return_pct": null,
+    "direction_correct": null,
+    "inside_move_band": null,
+    "invalidated": null,
+    "notes": [
+      "Only 0/12 future bars available."
+    ],
+    "baseline_directions": {
+      "persistence": "down"
+    },
+    "neutral_band_pct": null,
+    "outcome_label": null
+  },
+  {
+    "agent": "forecast-evaluator",
+    "forecast_id": "fc-3d2baa455aa5",
+    "run_id": "shadow-20270102T150628Z-d5835996",
+    "symbol": "ETHUSDT",
+    "timeframe": "4h",
+    "horizon_bars": 1,
+    "status": "pending",
+    "issued_at": "2027-01-02T15:06:31.654532+00:00",
+    "direction": "abstain",
+    "probability_low": 0.45,
+    "probability_high": 0.55,
+    "forward_return_pct": null,
+    "direction_correct": null,
+    "inside_move_band": null,
+    "invalidated": null,
+    "notes": [
+      "Only 0/1 future bars available."
+    ],
+    "baseline_directions": {
+      "persistence": "down"
+    },
+    "neutral_band_pct": null,
+    "outcome_label": null
+  },
+  {
+    "agent": "forecast-evaluator",
+    "forecast_id": "fc-3d2baa455aa5",
+    "run_id": "shadow-20270102T150628Z-d5835996",
+    "symbol": "ETHUSDT",
+    "timeframe": "4h",
+    "horizon_bars": 3,
+    "status": "pending",
+    "issued_at": "2027-01-02T15:06:31.654532+00:00",
+    "direction": "abstain",
+    "probability_low": 0.45,
+    "probability_high": 0.55,
+    "forward_return_pct": null,
+    "direction_correct": null,
+    "inside_move_band": null,
+    "invalidated": null,
+    "notes": [
+      "Only 0/3 future bars available."
+    ],
+    "baseline_directions": {
+      "persistence": "down"
+    },
+    "neutral_band_pct": null,
+    "outcome_label": null
+  },
+  {
+    "agent": "forecast-evaluator",
+    "forecast_id": "fc-3d2baa455aa5",
+    "run_id": "shadow-20270102T150628Z-d5835996",
+    "symbol": "ETHUSDT",
+    "timeframe": "4h",
+    "horizon_bars": 6,
+    "status": "pending",
+    "issued_at": "2027-01-02T15:06:31.654532+00:00",
+    "direction": "abstain",
+    "probability_low": 0.45,
+    "probability_high": 0.55,
+    "forward_return_pct": null,
+    "direction_correct": null,
+    "inside_move_band": null,
+    "invalidated": null,
+    "notes": [
+      "Only 0/6 future bars available."
+    ],
+    "baseline_directions": {
+      "persistence": "down"
+    },
+    "neutral_band_pct": null,
+    "outcome_label": null
+  },
+  {
+    "agent": "forecast-evaluator",
+    "forecast_id": "fc-3d2baa455aa5",
+    "run_id": "shadow-20270102T150628Z-d5835996",
+    "symbol": "ETHUSDT",
+    "timeframe": "4h",
+    "horizon_bars": 12,
+    "status": "pending",
+    "issued_at": "2027-01-02T15:06:31.654532+00:00",
+    "direction": "abstain",
+    "probability_low": 0.45,
+    "probability_high": 0.55,
+    "forward_return_pct": null,
+    "direction_correct": null,
+    "inside_move_band": null,
+    "invalidated": null,
+    "notes": [
+      "Only 0/12 future bars available."
+    ],
+    "baseline_directions": {
+      "persistence": "down"
+    },
+    "neutral_band_pct": null,
+    "outcome_label": null
+  },
+  {
+    "agent": "forecast-evaluator",
+    "forecast_id": "fc-da6510af4127",
+    "run_id": "shadow-20270102T150628Z-d5835996",
+    "symbol": "SOLUSDT",
+    "timeframe": "4h",
+    "horizon_bars": 1,
+    "status": "pending",
+    "issued_at": "2027-01-02T15:06:31.656308+00:00",
+    "direction": "abstain",
+    "probability_low": 0.45,
+    "probability_high": 0.55,
+    "forward_return_pct": null,
+    "direction_correct": null,
+    "inside_move_band": null,
+    "invalidated": null,
+    "notes": [
+      "Only 0/1 future bars available."
+    ],
+    "baseline_directions": {
+      "persistence": "down"
+    },
+    "neutral_band_pct": null,
+    "outcome_label": null
+  },
+  {
+    "agent": "forecast-evaluator",
+    "forecast_id": "fc-da6510af4127",
+    "run_id": "shadow-20270102T150628Z-d5835996",
+    "symbol": "SOLUSDT",
+    "timeframe": "4h",
+    "horizon_bars": 3,
+    "status": "pending",
+    "issued_at": "2027-01-02T15:06:31.656308+00:00",
+    "direction": "abstain",
+    "probability_low": 0.45,
+    "probability_high": 0.55,
+    "forward_return_pct": null,
+    "direction_correct": null,
+    "inside_move_band": null,
+    "invalidated": null,
+    "notes": [
+      "Only 0/3 future bars available."
+    ],
+    "baseline_directions": {
+      "persistence": "down"
+    },
+    "neutral_band_pct": null,
+    "outcome_label": null
+  },
+  {
+    "agent": "forecast-evaluator",
+    "forecast_id": "fc-da6510af4127",
+    "run_id": "shadow-20270102T150628Z-d5835996",
+    "symbol": "SOLUSDT",
+    "timeframe": "4h",
+    "horizon_bars": 6,
+    "status": "pending",
+    "issued_at": "2027-01-02T15:06:31.656308+00:00",
+    "direction": "abstain",
+    "probability_low": 0.45,
+    "probability_high": 0.55,
+    "forward_return_pct": null,
+    "direction_correct": null,
+    "inside_move_band": null,
+    "invalidated": null,
+    "notes": [
+      "Only 0/6 future bars available."
+    ],
+    "baseline_directions": {
+      "persistence": "down"
+    },
+    "neutral_band_pct": null,
+    "outcome_label": null
+  },
+  {
+    "agent": "forecast-evaluator",
+    "forecast_id": "fc-da6510af4127",
+    "run_id": "shadow-20270102T150628Z-d5835996",
+    "symbol": "SOLUSDT",
+    "timeframe": "4h",
+    "horizon_bars": 12,
+    "status": "pending",
+    "issued_at": "2027-01-02T15:06:31.656308+00:00",
+    "direction": "abstain",
+    "probability_low": 0.45,
+    "probability_high": 0.55,
+    "forward_return_pct": null,
+    "direction_correct": null,
+    "inside_move_band": null,
+    "invalidated": null,
+    "notes": [
+      "Only 0/12 future bars available."
+    ],
+    "baseline_directions": {
+      "persistence": "down"
+    },
+    "neutral_band_pct": null,
+    "outcome_label": null
+  },
+  {
+    "agent": "forecast-evaluator",
+    "forecast_id": "fc-aa14a7c67fcd",
+    "run_id": "shadow-20270102T150628Z-d5835996",
+    "symbol": "ZECUSDT",
+    "timeframe": "4h",
+    "horizon_bars": 1,
+    "status": "pending",
+    "issued_at": "2027-01-02T15:06:31.657997+00:00",
+    "direction": "abstain",
+    "probability_low": 0.45,
+    "probability_high": 0.55,
+    "forward_return_pct": null,
+    "direction_correct": null,
+    "inside_move_band": null,
+    "invalidated": null,
+    "notes": [
+      "Only 0/1 future bars available."
+    ],
+    "baseline_directions": {
+      "persistence": "down"
+    },
+    "neutral_band_pct": null,
+    "outcome_label": null
+  },
+  {
+    "agent": "forecast-evaluator",
+    "forecast_id": "fc-aa14a7c67fcd",
+    "run_id": "shadow-20270102T150628Z-d5835996",
+    "symbol": "ZECUSDT",
+    "timeframe": "4h",
+    "horizon_bars": 3,
+    "status": "pending",
+    "issued_at": "2027-01-02T15:06:31.657997+00:00",
+    "direction": "abstain",
+    "probability_low": 0.45,
+    "probability_high": 0.55,
+    "forward_return_pct": null,
+    "direction_correct": null,
+    "inside_move_band": null,
+    "invalidated": null,
+    "notes": [
+      "Only 0/3 future bars available."
+    ],
+    "baseline_directions": {
+      "persistence": "down"
+    },
+    "neutral_band_pct": null,
+    "outcome_label": null
+  },
+  {
+    "agent": "forecast-evaluator",
+    "forecast_id": "fc-aa14a7c67fcd",
+    "run_id": "shadow-20270102T150628Z-d5835996",
+    "symbol": "ZECUSDT",
+    "timeframe": "4h",
+    "horizon_bars": 6,
+    "status": "pending",
+    "issued_at": "2027-01-02T15:06:31.657997+00:00",
+    "direction": "abstain",
+    "probability_low": 0.45,
+    "probability_high": 0.55,
+    "forward_return_pct": null,
+    "direction_correct": null,
+    "inside_move_band": null,
+    "invalidated": null,
+    "notes": [
+      "Only 0/6 future bars available."
+    ],
+    "baseline_directions": {
+      "persistence": "down"
+    },
+    "neutral_band_pct": null,
+    "outcome_label": null
+  },
+  {
+    "agent": "forecast-evaluator",
+    "forecast_id": "fc-aa14a7c67fcd",
+    "run_id": "shadow-20270102T150628Z-d5835996",
+    "symbol": "ZECUSDT",
+    "timeframe": "4h",
+    "horizon_bars": 12,
+    "status": "pending",
+    "issued_at": "2027-01-02T15:06:31.657997+00:00",
+    "direction": "abstain",
+    "probability_low": 0.45,
+    "probability_high": 0.55,
+    "forward_return_pct": null,
+    "direction_correct": null,
+    "inside_move_band": null,
+    "invalidated": null,
+    "notes": [
+      "Only 0/12 future bars available."
+    ],
+    "baseline_directions": {
+      "persistence": "down"
+    },
+    "neutral_band_pct": null,
+    "outcome_label": null
+  },
+  {
+    "agent": "forecast-evaluator",
+    "forecast_id": "fc-0c32c23613e8",
+    "run_id": "shadow-20270102T150628Z-d5835996",
+    "symbol": "ZAMAUSDT",
+    "timeframe": "4h",
+    "horizon_bars": 1,
+    "status": "pending",
+    "issued_at": "2027-01-02T15:06:31.659562+00:00",
+    "direction": "abstain",
+    "probability_low": 0.45,
+    "probability_high": 0.55,
+    "forward_return_pct": null,
+    "direction_correct": null,
+    "inside_move_band": null,
+    "invalidated": null,
+    "notes": [
+      "Only 0/1 future bars available."
+    ],
+    "baseline_directions": {
+      "persistence": "down"
+    },
+    "neutral_band_pct": null,
+    "outcome_label": null
+  },
+  {
+    "agent": "forecast-evaluator",
+    "forecast_id": "fc-0c32c23613e8",
+    "run_id": "shadow-20270102T150628Z-d5835996",
+    "symbol": "ZAMAUSDT",
+    "timeframe": "4h",
+    "horizon_bars": 3,
+    "status": "pending",
+    "issued_at": "2027-01-02T15:06:31.659562+00:00",
+    "direction": "abstain",
+    "probability_low": 0.45,
+    "probability_high": 0.55,
+    "forward_return_pct": null,
+    "direction_correct": null,
+    "inside_move_band": null,
+    "invalidated": null,
+    "notes": [
+      "Only 0/3 future bars available."
+    ],
+    "baseline_directions": {
+      "persistence": "down"
+    },
+    "neutral_band_pct": null,
+    "outcome_label": null
+  },
+  {
+    "agent": "forecast-evaluator",
+    "forecast_id": "fc-0c32c23613e8",
+    "run_id": "shadow-20270102T150628Z-d5835996",
+    "symbol": "ZAMAUSDT",
+    "timeframe": "4h",
+    "horizon_bars": 6,
+    "status": "pending",
+    "issued_at": "2027-01-02T15:06:31.659562+00:00",
+    "direction": "abstain",
+    "probability_low": 0.45,
+    "probability_high": 0.55,
+    "forward_return_pct": null,
+    "direction_correct": null,
+    "inside_move_band": null,
+    "invalidated": null,
+    "notes": [
+      "Only 0/6 future bars available."
+    ],
+    "baseline_directions": {
+      "persistence": "down"
+    },
+    "neutral_band_pct": null,
+    "outcome_label": null
+  },
+  {
+    "agent": "forecast-evaluator",
+    "forecast_id": "fc-0c32c23613e8",
+    "run_id": "shadow-20270102T150628Z-d5835996",
+    "symbol": "ZAMAUSDT",
+    "timeframe": "4h",
+    "horizon_bars": 12,
+    "status": "pending",
+    "issued_at": "2027-01-02T15:06:31.659562+00:00",
     "direction": "abstain",
     "probability_low": 0.45,
     "probability_high": 0.55,
